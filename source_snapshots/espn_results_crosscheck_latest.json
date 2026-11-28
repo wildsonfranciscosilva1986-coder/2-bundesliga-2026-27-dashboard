@@ -1,7 +1,7 @@
 {
   "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard",
-  "cutoff": "2026-11-26 15:57 America/Sao_Paulo",
-  "checked": 108,
+  "cutoff": "2026-11-28 14:28 America/Sao_Paulo",
+  "checked": 113,
   "mismatches": [],
   "missing": [],
   "results": [
@@ -1624,6 +1624,81 @@
       "espn_event_id": "401885052",
       "official_match_url": "https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/12/1-fc-kaiserslautern-vs-sg-dynamo-dresden/liveticker",
       "independent_match_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261122"
+    },
+    {
+      "round": 13,
+      "official_match_id": "DFL-MAT-J043RV",
+      "home": "Bochum",
+      "official_home_goals": "2",
+      "espn_home_goals": "2",
+      "away": "Darmstadt",
+      "official_away_goals": "0",
+      "espn_away_goals": "0",
+      "espn_status": "STATUS_FULL_TIME",
+      "match": true,
+      "espn_event_id": "401885045",
+      "official_match_url": "https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/13/vfl-bochum-1848-vs-sv-darmstadt-98/liveticker",
+      "independent_match_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261127"
+    },
+    {
+      "round": 13,
+      "official_match_id": "DFL-MAT-J043RT",
+      "home": "Heidenheim",
+      "official_home_goals": "3",
+      "espn_home_goals": "3",
+      "away": "Nuremberg",
+      "official_away_goals": "1",
+      "espn_away_goals": "1",
+      "espn_status": "STATUS_FULL_TIME",
+      "match": true,
+      "espn_event_id": "401885047",
+      "official_match_url": "https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/13/1-fc-heidenheim-1846-vs-1-fc-nuernberg/liveticker",
+      "independent_match_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261127"
+    },
+    {
+      "round": 13,
+      "official_match_id": "DFL-MAT-J043RX",
+      "home": "Holstein Kiel",
+      "official_home_goals": "3",
+      "espn_home_goals": "3",
+      "away": "Kaiserslautern",
+      "official_away_goals": "0",
+      "espn_away_goals": "0",
+      "espn_status": "STATUS_FULL_TIME",
+      "match": true,
+      "espn_event_id": "401885043",
+      "official_match_url": "https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/13/holstein-kiel-vs-1-fc-kaiserslautern/liveticker",
+      "independent_match_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261128"
+    },
+    {
+      "round": 13,
+      "official_match_id": "DFL-MAT-J043RW",
+      "home": "Dynamo Dresden",
+      "official_home_goals": "2",
+      "espn_home_goals": "2",
+      "away": "St. Pauli",
+      "official_away_goals": "1",
+      "espn_away_goals": "1",
+      "espn_status": "STATUS_FULL_TIME",
+      "match": true,
+      "espn_event_id": "401885044",
+      "official_match_url": "https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/13/sg-dynamo-dresden-vs-fc-st-pauli/liveticker",
+      "independent_match_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261128"
+    },
+    {
+      "round": 13,
+      "official_match_id": "DFL-MAT-J043RU",
+      "home": "Hertha Berlin",
+      "official_home_goals": "4",
+      "espn_home_goals": "4",
+      "away": "Karlsruhe",
+      "official_away_goals": "0",
+      "espn_away_goals": "0",
+      "espn_status": "STATUS_FULL_TIME",
+      "match": true,
+      "espn_event_id": "401885046",
+      "official_match_url": "https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/13/hertha-bsc-vs-karlsruher-sc/liveticker",
+      "independent_match_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261128"
     }
   ]
 }

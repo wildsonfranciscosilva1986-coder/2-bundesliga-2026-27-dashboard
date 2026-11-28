@@ -1,6 +1,6 @@
 {
   "url": "https://www.bundesliga.com/en/2bundesliga/table",
-  "retrieved_at": "2026-11-26 15:57 America/Sao_Paulo",
+  "retrieved_at": "2026-11-28 14:28 America/Sao_Paulo",
   "entries": [
     {
       "club": {
@@ -14,17 +14,17 @@
         "threeLetterCode": "BSC"
       },
       "draws": 1,
-      "gamesPlayed": 12,
-      "goalDifference": 20,
+      "gamesPlayed": 13,
+      "goalDifference": 24,
       "goalsAgainst": 9,
-      "goalsScored": 29,
+      "goalsScored": 33,
       "losses": 0,
-      "points": 34,
+      "points": 37,
       "qualification": "PROMOTION",
       "rank": 1,
       "subRank": 0,
       "tendency": "STABLE",
-      "wins": 11,
+      "wins": 12,
       "qualificationColor": "#138F16"
     },
     {
@@ -39,11 +39,11 @@
         "threeLetterCode": "FCN"
       },
       "draws": 3,
-      "gamesPlayed": 12,
-      "goalDifference": 12,
-      "goalsAgainst": 15,
-      "goalsScored": 27,
-      "losses": 2,
+      "gamesPlayed": 13,
+      "goalDifference": 10,
+      "goalsAgainst": 18,
+      "goalsScored": 28,
+      "losses": 3,
       "points": 24,
       "qualification": "PROMOTION",
       "rank": 2,
@@ -73,7 +73,7 @@
       "qualification": "PLAY_OFF",
       "rank": 3,
       "subRank": 0,
-      "tendency": "UP",
+      "tendency": "STABLE",
       "wins": 7,
       "qualificationColor": "#EEAC57"
     },
@@ -98,7 +98,7 @@
       "qualification": "NONE",
       "rank": 4,
       "subRank": 0,
-      "tendency": "UP",
+      "tendency": "STABLE",
       "wins": 6
     },
     {
@@ -113,17 +113,41 @@
         "threeLetterCode": "FCK"
       },
       "draws": 4,
-      "gamesPlayed": 12,
-      "goalDifference": 3,
-      "goalsAgainst": 9,
+      "gamesPlayed": 13,
+      "goalDifference": 0,
+      "goalsAgainst": 12,
       "goalsScored": 12,
-      "losses": 2,
+      "losses": 3,
       "points": 22,
       "qualification": "NONE",
       "rank": 5,
       "subRank": 0,
-      "tendency": "DOWN",
+      "tendency": "STABLE",
       "wins": 6
+    },
+    {
+      "club": {
+        "dflDatalibraryClubId": "DFL-CLU-000018",
+        "id": "DFL-CLU-000018",
+        "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001KA/DFL-CLU-000018.svg",
+        "nameFull": "1. FC Heidenheim 1846",
+        "nameShort": "Heidenheim",
+        "slugifiedFull": "1-fc-heidenheim-1846",
+        "slugifiedSmall": "heidenheim",
+        "threeLetterCode": "FCH"
+      },
+      "draws": 4,
+      "gamesPlayed": 13,
+      "goalDifference": -1,
+      "goalsAgainst": 24,
+      "goalsScored": 23,
+      "losses": 4,
+      "points": 19,
+      "qualification": "NONE",
+      "rank": 6,
+      "subRank": 0,
+      "tendency": "UP",
+      "wins": 5
     },
     {
       "club": {
@@ -144,34 +168,34 @@
       "losses": 5,
       "points": 17,
       "qualification": "NONE",
-      "rank": 6,
+      "rank": 7,
       "subRank": 0,
-      "tendency": "STABLE",
+      "tendency": "DOWN",
       "wins": 5
     },
     {
       "club": {
-        "dflDatalibraryClubId": "DFL-CLU-000018",
-        "id": "DFL-CLU-000018",
-        "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001KA/DFL-CLU-000018.svg",
-        "nameFull": "1. FC Heidenheim 1846",
-        "nameShort": "Heidenheim",
-        "slugifiedFull": "1-fc-heidenheim-1846",
-        "slugifiedSmall": "heidenheim",
-        "threeLetterCode": "FCH"
+        "dflDatalibraryClubId": "DFL-CLU-00000S",
+        "id": "DFL-CLU-00000S",
+        "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001KA/DFL-CLU-00000S.svg",
+        "nameFull": "VfL Bochum 1848",
+        "nameShort": "Bochum",
+        "slugifiedFull": "vfl-bochum-1848",
+        "slugifiedSmall": "bochum",
+        "threeLetterCode": "BOC"
       },
-      "draws": 4,
-      "gamesPlayed": 12,
-      "goalDifference": -3,
-      "goalsAgainst": 23,
-      "goalsScored": 20,
-      "losses": 4,
-      "points": 16,
+      "draws": 2,
+      "gamesPlayed": 13,
+      "goalDifference": -2,
+      "goalsAgainst": 15,
+      "goalsScored": 13,
+      "losses": 6,
+      "points": 17,
       "qualification": "NONE",
-      "rank": 7,
+      "rank": 8,
       "subRank": 0,
-      "tendency": "STABLE",
-      "wins": 4
+      "tendency": "UP",
+      "wins": 5
     },
     {
       "club": {
@@ -185,17 +209,41 @@
         "threeLetterCode": "STP"
       },
       "draws": 6,
-      "gamesPlayed": 12,
-      "goalDifference": -1,
-      "goalsAgainst": 16,
-      "goalsScored": 15,
-      "losses": 3,
+      "gamesPlayed": 13,
+      "goalDifference": -2,
+      "goalsAgainst": 18,
+      "goalsScored": 16,
+      "losses": 4,
       "points": 15,
       "qualification": "NONE",
-      "rank": 8,
+      "rank": 9,
+      "subRank": 0,
+      "tendency": "DOWN",
+      "wins": 3
+    },
+    {
+      "club": {
+        "dflDatalibraryClubId": "DFL-CLU-00000N",
+        "id": "DFL-CLU-00000N",
+        "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001KA/DFL-CLU-00000N.svg",
+        "nameFull": "SG Dynamo Dresden",
+        "nameShort": "Dresden",
+        "slugifiedFull": "sg-dynamo-dresden",
+        "slugifiedSmall": "dresden",
+        "threeLetterCode": "SGD"
+      },
+      "draws": 3,
+      "gamesPlayed": 13,
+      "goalDifference": -4,
+      "goalsAgainst": 23,
+      "goalsScored": 19,
+      "losses": 6,
+      "points": 15,
+      "qualification": "NONE",
+      "rank": 10,
       "subRank": 0,
       "tendency": "UP",
-      "wins": 3
+      "wins": 4
     },
     {
       "club": {
@@ -216,9 +264,9 @@
       "losses": 5,
       "points": 15,
       "qualification": "NONE",
-      "rank": 9,
+      "rank": 11,
       "subRank": 0,
-      "tendency": "UP",
+      "tendency": "DOWN",
       "wins": 4
     },
     {
@@ -240,31 +288,7 @@
       "losses": 6,
       "points": 14,
       "qualification": "NONE",
-      "rank": 10,
-      "subRank": 0,
-      "tendency": "UP",
-      "wins": 4
-    },
-    {
-      "club": {
-        "dflDatalibraryClubId": "DFL-CLU-00000S",
-        "id": "DFL-CLU-00000S",
-        "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001KA/DFL-CLU-00000S.svg",
-        "nameFull": "VfL Bochum 1848",
-        "nameShort": "Bochum",
-        "slugifiedFull": "vfl-bochum-1848",
-        "slugifiedSmall": "bochum",
-        "threeLetterCode": "BOC"
-      },
-      "draws": 2,
-      "gamesPlayed": 12,
-      "goalDifference": -4,
-      "goalsAgainst": 15,
-      "goalsScored": 11,
-      "losses": 6,
-      "points": 14,
-      "qualification": "NONE",
-      "rank": 11,
+      "rank": 12,
       "subRank": 0,
       "tendency": "DOWN",
       "wins": 4
@@ -288,33 +312,9 @@
       "losses": 6,
       "points": 12,
       "qualification": "NONE",
-      "rank": 12,
-      "subRank": 0,
-      "tendency": "UP",
-      "wins": 3
-    },
-    {
-      "club": {
-        "dflDatalibraryClubId": "DFL-CLU-00000N",
-        "id": "DFL-CLU-00000N",
-        "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001KA/DFL-CLU-00000N.svg",
-        "nameFull": "SG Dynamo Dresden",
-        "nameShort": "Dresden",
-        "slugifiedFull": "sg-dynamo-dresden",
-        "slugifiedSmall": "dresden",
-        "threeLetterCode": "SGD"
-      },
-      "draws": 3,
-      "gamesPlayed": 12,
-      "goalDifference": -5,
-      "goalsAgainst": 22,
-      "goalsScored": 17,
-      "losses": 6,
-      "points": 12,
-      "qualification": "NONE",
       "rank": 13,
       "subRank": 0,
-      "tendency": "UP",
+      "tendency": "DOWN",
       "wins": 3
     },
     {
@@ -338,31 +338,7 @@
       "qualification": "NONE",
       "rank": 14,
       "subRank": 0,
-      "tendency": "DOWN",
-      "wins": 3
-    },
-    {
-      "club": {
-        "dflDatalibraryClubId": "DFL-CLU-00000T",
-        "id": "DFL-CLU-00000T",
-        "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001KA/DFL-CLU-00000T.svg",
-        "nameFull": "Karlsruher SC",
-        "nameShort": "Karlsruhe",
-        "slugifiedFull": "karlsruher-sc",
-        "slugifiedSmall": "karlsruhe",
-        "threeLetterCode": "KSC"
-      },
-      "draws": 3,
-      "gamesPlayed": 12,
-      "goalDifference": -9,
-      "goalsAgainst": 24,
-      "goalsScored": 15,
-      "losses": 6,
-      "points": 12,
-      "qualification": "NONE",
-      "rank": 15,
-      "subRank": 0,
-      "tendency": "UP",
+      "tendency": "STABLE",
       "wins": 3
     },
     {
@@ -377,18 +353,67 @@
         "threeLetterCode": "SVD"
       },
       "draws": 3,
-      "gamesPlayed": 12,
-      "goalDifference": -10,
-      "goalsAgainst": 22,
+      "gamesPlayed": 13,
+      "goalDifference": -12,
+      "goalsAgainst": 24,
       "goalsScored": 12,
-      "losses": 6,
+      "losses": 7,
+      "points": 12,
+      "qualification": "NONE",
+      "rank": 15,
+      "subRank": 0,
+      "tendency": "UP",
+      "wins": 3
+    },
+    {
+      "club": {
+        "dflDatalibraryClubId": "DFL-CLU-00000T",
+        "id": "DFL-CLU-00000T",
+        "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001KA/DFL-CLU-00000T.svg",
+        "nameFull": "Karlsruher SC",
+        "nameShort": "Karlsruhe",
+        "slugifiedFull": "karlsruher-sc",
+        "slugifiedSmall": "karlsruhe",
+        "threeLetterCode": "KSC"
+      },
+      "draws": 3,
+      "gamesPlayed": 13,
+      "goalDifference": -13,
+      "goalsAgainst": 28,
+      "goalsScored": 15,
+      "losses": 7,
       "points": 12,
       "qualification": "PLAY_OFF",
       "rank": 16,
       "subRank": 0,
-      "tendency": "UP",
+      "tendency": "DOWN",
       "wins": 3,
       "qualificationColor": "#EEAC57"
+    },
+    {
+      "club": {
+        "dflDatalibraryClubId": "DFL-CLU-000N5P",
+        "id": "DFL-CLU-000N5P",
+        "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001KA/DFL-CLU-000N5P.svg",
+        "nameFull": "Holstein Kiel",
+        "nameShort": "Kiel",
+        "slugifiedFull": "holstein-kiel",
+        "slugifiedSmall": "kiel",
+        "threeLetterCode": "KSV"
+      },
+      "draws": 5,
+      "gamesPlayed": 13,
+      "goalDifference": -3,
+      "goalsAgainst": 17,
+      "goalsScored": 14,
+      "losses": 6,
+      "points": 11,
+      "qualification": "RELEGATION",
+      "rank": 17,
+      "subRank": 0,
+      "tendency": "UP",
+      "wins": 2,
+      "qualificationColor": "#D75452"
     },
     {
       "club": {
@@ -409,35 +434,10 @@
       "losses": 5,
       "points": 11,
       "qualification": "RELEGATION",
-      "rank": 17,
+      "rank": 18,
       "subRank": 0,
       "tendency": "DOWN",
       "wins": 2,
-      "qualificationColor": "#D75452"
-    },
-    {
-      "club": {
-        "dflDatalibraryClubId": "DFL-CLU-000N5P",
-        "id": "DFL-CLU-000N5P",
-        "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001KA/DFL-CLU-000N5P.svg",
-        "nameFull": "Holstein Kiel",
-        "nameShort": "Kiel",
-        "slugifiedFull": "holstein-kiel",
-        "slugifiedSmall": "kiel",
-        "threeLetterCode": "KSV"
-      },
-      "draws": 5,
-      "gamesPlayed": 12,
-      "goalDifference": -6,
-      "goalsAgainst": 17,
-      "goalsScored": 11,
-      "losses": 6,
-      "points": 8,
-      "qualification": "RELEGATION",
-      "rank": 18,
-      "subRank": 0,
-      "tendency": "STABLE",
-      "wins": 1,
       "qualificationColor": "#D75452"
     }
   ]
