@@ -1,6 +1,6 @@
 {
   "url": "https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/13",
-  "retrieved_at": "2026-11-28 14:28 America/Sao_Paulo",
+  "retrieved_at": "2026-11-29 14:41 America/Sao_Paulo",
   "matches": [
     {
       "dflDatalibraryCompetitionId": "DFL-COM-000002",
@@ -315,15 +315,38 @@
       "dflDatalibraryMatchId": "DFL-MAT-J043S1",
       "dflDatalibraryMatchdayId": "DFL-DAY-004CC5",
       "dflDatalibrarySeasonId": "DFL-SEA-0001KA",
+      "en": {
+        "highlightVideo": {
+          "duration": 66,
+          "videoId": "Fag3W3RF"
+        }
+      },
+      "kickOff": "2026-11-28T19:30:04+0000",
       "matchDateFixed": true,
       "matchId": "DFL-MAT-J043S1",
-      "matchStatus": "PRE_MATCH",
+      "matchStatus": "FINAL_WHISTLE",
       "matchday": 13,
       "matchdayRange": {
         "end": "2026-11-29T00:00:00+0000",
         "start": "2026-11-27T00:00:00+0000"
       },
+      "minuteOfPlay": {
+        "injuryTime": 5,
+        "minute": 90
+      },
       "plannedKickOff": "2026-11-28T19:30:00+0000",
+      "score": {
+        "away": {
+          "fulltime": 1,
+          "halftime": 0,
+          "live": 1
+        },
+        "home": {
+          "fulltime": 0,
+          "halftime": 0,
+          "live": 0
+        }
+      },
       "seasonOrder": 114,
       "slugs": {
         "slugLong": "vfl-osnabrueck-vs-hannover-96"
@@ -356,15 +379,38 @@
       "dflDatalibraryMatchId": "DFL-MAT-J043S0",
       "dflDatalibraryMatchdayId": "DFL-DAY-004CC5",
       "dflDatalibrarySeasonId": "DFL-SEA-0001KA",
+      "en": {
+        "highlightVideo": {
+          "duration": 57,
+          "videoId": "CQPbRhmi"
+        }
+      },
+      "kickOff": "2026-11-29T12:30:04+0000",
       "matchDateFixed": true,
       "matchId": "DFL-MAT-J043S0",
-      "matchStatus": "PRE_MATCH",
+      "matchStatus": "FINAL_WHISTLE",
       "matchday": 13,
       "matchdayRange": {
         "end": "2026-11-29T00:00:00+0000",
         "start": "2026-11-27T00:00:00+0000"
       },
+      "minuteOfPlay": {
+        "injuryTime": 2,
+        "minute": 90
+      },
       "plannedKickOff": "2026-11-29T12:30:00+0000",
+      "score": {
+        "away": {
+          "fulltime": 0,
+          "halftime": 0,
+          "live": 0
+        },
+        "home": {
+          "fulltime": 0,
+          "halftime": 0,
+          "live": 0
+        }
+      },
       "seasonOrder": 117,
       "slugs": {
         "slugLong": "spvgg-greuther-fuerth-vs-dsc-arminia-bielefeld"
@@ -397,15 +443,38 @@
       "dflDatalibraryMatchId": "DFL-MAT-J043RZ",
       "dflDatalibraryMatchdayId": "DFL-DAY-004CC5",
       "dflDatalibrarySeasonId": "DFL-SEA-0001KA",
+      "en": {
+        "highlightVideo": {
+          "duration": 65,
+          "videoId": "BsYqD6WO"
+        }
+      },
+      "kickOff": "2026-11-29T12:30:02+0000",
       "matchDateFixed": true,
       "matchId": "DFL-MAT-J043RZ",
-      "matchStatus": "PRE_MATCH",
+      "matchStatus": "FINAL_WHISTLE",
       "matchday": 13,
       "matchdayRange": {
         "end": "2026-11-29T00:00:00+0000",
         "start": "2026-11-27T00:00:00+0000"
       },
+      "minuteOfPlay": {
+        "injuryTime": 4,
+        "minute": 90
+      },
       "plannedKickOff": "2026-11-29T12:30:00+0000",
+      "score": {
+        "away": {
+          "fulltime": 1,
+          "halftime": 0,
+          "live": 1
+        },
+        "home": {
+          "fulltime": 1,
+          "halftime": 0,
+          "live": 1
+        }
+      },
       "seasonOrder": 116,
       "slugs": {
         "slugLong": "eintracht-braunschweig-vs-vfl-wolfsburg"
@@ -438,15 +507,38 @@
       "dflDatalibraryMatchId": "DFL-MAT-J043RY",
       "dflDatalibraryMatchdayId": "DFL-DAY-004CC5",
       "dflDatalibrarySeasonId": "DFL-SEA-0001KA",
+      "en": {
+        "highlightVideo": {
+          "duration": 64,
+          "videoId": "9qQDN6OR"
+        }
+      },
+      "kickOff": "2026-11-29T12:30:02+0000",
       "matchDateFixed": true,
       "matchId": "DFL-MAT-J043RY",
-      "matchStatus": "PRE_MATCH",
+      "matchStatus": "FINAL_WHISTLE",
       "matchday": 13,
       "matchdayRange": {
         "end": "2026-11-29T00:00:00+0000",
         "start": "2026-11-27T00:00:00+0000"
       },
+      "minuteOfPlay": {
+        "injuryTime": 4,
+        "minute": 90
+      },
       "plannedKickOff": "2026-11-29T12:30:00+0000",
+      "score": {
+        "away": {
+          "fulltime": 1,
+          "halftime": 0,
+          "live": 1
+        },
+        "home": {
+          "fulltime": 2,
+          "halftime": 1,
+          "live": 2
+        }
+      },
       "seasonOrder": 115,
       "slugs": {
         "slugLong": "1-fc-magdeburg-vs-fc-energie-cottbus"

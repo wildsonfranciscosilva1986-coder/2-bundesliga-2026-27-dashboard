@@ -1,7 +1,7 @@
 {
   "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard",
-  "cutoff": "2026-11-28 14:28 America/Sao_Paulo",
-  "checked": 113,
+  "cutoff": "2026-11-29 14:41 America/Sao_Paulo",
+  "checked": 117,
   "mismatches": [],
   "missing": [],
   "results": [
@@ -1699,6 +1699,66 @@
       "espn_event_id": "401885046",
       "official_match_url": "https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/13/hertha-bsc-vs-karlsruher-sc/liveticker",
       "independent_match_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261128"
+    },
+    {
+      "round": 13,
+      "official_match_id": "DFL-MAT-J043S1",
+      "home": "VfL Osnabrück",
+      "official_home_goals": "0",
+      "espn_home_goals": "0",
+      "away": "Hannover 96",
+      "official_away_goals": "1",
+      "espn_away_goals": "1",
+      "espn_status": "STATUS_FULL_TIME",
+      "match": true,
+      "espn_event_id": "401885039",
+      "official_match_url": "https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/13/vfl-osnabrueck-vs-hannover-96/liveticker",
+      "independent_match_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261128"
+    },
+    {
+      "round": 13,
+      "official_match_id": "DFL-MAT-J043S0",
+      "home": "Greuther Fürth",
+      "official_home_goals": "0",
+      "espn_home_goals": "0",
+      "away": "Arminia Bielefeld",
+      "official_away_goals": "0",
+      "espn_away_goals": "0",
+      "espn_status": "STATUS_FULL_TIME",
+      "match": true,
+      "espn_event_id": "401885040",
+      "official_match_url": "https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/13/spvgg-greuther-fuerth-vs-dsc-arminia-bielefeld/liveticker",
+      "independent_match_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261129"
+    },
+    {
+      "round": 13,
+      "official_match_id": "DFL-MAT-J043RZ",
+      "home": "Eintracht Braunschweig",
+      "official_home_goals": "1",
+      "espn_home_goals": "1",
+      "away": "Wolfsburg",
+      "official_away_goals": "1",
+      "espn_away_goals": "1",
+      "espn_status": "STATUS_FULL_TIME",
+      "match": true,
+      "espn_event_id": "401885041",
+      "official_match_url": "https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/13/eintracht-braunschweig-vs-vfl-wolfsburg/liveticker",
+      "independent_match_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261129"
+    },
+    {
+      "round": 13,
+      "official_match_id": "DFL-MAT-J043RY",
+      "home": "Magdeburg",
+      "official_home_goals": "2",
+      "espn_home_goals": "2",
+      "away": "Energie Cottbus",
+      "official_away_goals": "1",
+      "espn_away_goals": "1",
+      "espn_status": "STATUS_FULL_TIME",
+      "match": true,
+      "espn_event_id": "401885042",
+      "official_match_url": "https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/13/1-fc-magdeburg-vs-fc-energie-cottbus/liveticker",
+      "independent_match_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261129"
     }
   ]
 }

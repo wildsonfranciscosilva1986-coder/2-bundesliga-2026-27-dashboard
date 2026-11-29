@@ -112,10 +112,10 @@ round,date,date_range,kickoff_time,timezone,home,away,home_goals,away_goals,stat
 13,2026-11-28,,13:00,Europe/Berlin,Holstein Kiel,Kaiserslautern,3,0,finished,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/13/holstein-kiel-vs-1-fc-kaiserslautern/liveticker,DFL-MAT-J043RX
 13,2026-11-28,,13:00,Europe/Berlin,Dynamo Dresden,St. Pauli,2,1,finished,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/13/sg-dynamo-dresden-vs-fc-st-pauli/liveticker,DFL-MAT-J043RW
 13,2026-11-28,,13:00,Europe/Berlin,Hertha Berlin,Karlsruhe,4,0,finished,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/13/hertha-bsc-vs-karlsruher-sc/liveticker,DFL-MAT-J043RU
-13,2026-11-28,,20:30,Europe/Berlin,VfL Osnabrück,Hannover 96,,,scheduled,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/13/vfl-osnabrueck-vs-hannover-96/liveticker,DFL-MAT-J043S1
-13,2026-11-29,,13:30,Europe/Berlin,Greuther Fürth,Arminia Bielefeld,,,scheduled,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/13/spvgg-greuther-fuerth-vs-dsc-arminia-bielefeld/liveticker,DFL-MAT-J043S0
-13,2026-11-29,,13:30,Europe/Berlin,Eintracht Braunschweig,Wolfsburg,,,scheduled,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/13/eintracht-braunschweig-vs-vfl-wolfsburg/liveticker,DFL-MAT-J043RZ
-13,2026-11-29,,13:30,Europe/Berlin,Magdeburg,Energie Cottbus,,,scheduled,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/13/1-fc-magdeburg-vs-fc-energie-cottbus/liveticker,DFL-MAT-J043RY
+13,2026-11-28,,20:30,Europe/Berlin,VfL Osnabrück,Hannover 96,0,1,finished,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/13/vfl-osnabrueck-vs-hannover-96/liveticker,DFL-MAT-J043S1
+13,2026-11-29,,13:30,Europe/Berlin,Greuther Fürth,Arminia Bielefeld,0,0,finished,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/13/spvgg-greuther-fuerth-vs-dsc-arminia-bielefeld/liveticker,DFL-MAT-J043S0
+13,2026-11-29,,13:30,Europe/Berlin,Eintracht Braunschweig,Wolfsburg,1,1,finished,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/13/eintracht-braunschweig-vs-vfl-wolfsburg/liveticker,DFL-MAT-J043RZ
+13,2026-11-29,,13:30,Europe/Berlin,Magdeburg,Energie Cottbus,2,1,finished,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/13/1-fc-magdeburg-vs-fc-energie-cottbus/liveticker,DFL-MAT-J043RY
 14,2026-12-04,,18:30,Europe/Berlin,Energie Cottbus,VfL Osnabrück,,,scheduled,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/14/fc-energie-cottbus-vs-vfl-osnabrueck/liveticker,DFL-MAT-J043SA
 14,2026-12-04,,18:30,Europe/Berlin,Arminia Bielefeld,Dynamo Dresden,,,scheduled,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/14/dsc-arminia-bielefeld-vs-sg-dynamo-dresden/liveticker,DFL-MAT-J043S9
 14,2026-12-05,,13:00,Europe/Berlin,Karlsruhe,Holstein Kiel,,,scheduled,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/14/karlsruher-sc-vs-holstein-kiel/liveticker,DFL-MAT-J043S8
