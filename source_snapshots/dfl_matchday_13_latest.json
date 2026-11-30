@@ -1,6 +1,6 @@
 {
   "url": "https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/13",
-  "retrieved_at": "2026-11-29 14:41 America/Sao_Paulo",
+  "retrieved_at": "2026-11-30 19:22 America/Sao_Paulo",
   "matches": [
     {
       "dflDatalibraryCompetitionId": "DFL-COM-000002",
@@ -135,6 +135,12 @@
       "dflDatalibraryMatchId": "DFL-MAT-J043RX",
       "dflDatalibraryMatchdayId": "DFL-DAY-004CC5",
       "dflDatalibrarySeasonId": "DFL-SEA-0001KA",
+      "en": {
+        "highlightVideo": {
+          "duration": 60,
+          "videoId": "y7QhrU0m"
+        }
+      },
       "kickOff": "2026-11-28T12:00:34+0000",
       "matchDateFixed": true,
       "matchId": "DFL-MAT-J043RX",
@@ -193,6 +199,12 @@
       "dflDatalibraryMatchId": "DFL-MAT-J043RW",
       "dflDatalibraryMatchdayId": "DFL-DAY-004CC5",
       "dflDatalibrarySeasonId": "DFL-SEA-0001KA",
+      "en": {
+        "highlightVideo": {
+          "duration": 61,
+          "videoId": "r5ktbT7I"
+        }
+      },
       "kickOff": "2026-11-28T12:00:01+0000",
       "matchDateFixed": true,
       "matchId": "DFL-MAT-J043RW",
