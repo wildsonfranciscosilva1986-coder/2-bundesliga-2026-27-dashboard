@@ -1,6 +1,6 @@
 {
   "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard",
-  "cutoff": "2026-12-02 03:48 America/Sao_Paulo",
+  "cutoff": "2026-12-03 08:20 America/Sao_Paulo",
   "checked": 117,
   "mismatches": [],
   "missing": [],
