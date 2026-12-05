@@ -1,21 +1,44 @@
 {
   "url": "https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/14",
-  "retrieved_at": "2026-12-03 08:20 America/Sao_Paulo",
+  "retrieved_at": "2026-12-05 14:53 America/Sao_Paulo",
   "matches": [
     {
       "dflDatalibraryCompetitionId": "DFL-COM-000002",
       "dflDatalibraryMatchId": "DFL-MAT-J043SA",
       "dflDatalibraryMatchdayId": "DFL-DAY-004CC6",
       "dflDatalibrarySeasonId": "DFL-SEA-0001KA",
+      "en": {
+        "highlightVideo": {
+          "duration": 64,
+          "videoId": "vfePKf4D"
+        }
+      },
+      "kickOff": "2026-12-04T17:30:48+0000",
       "matchDateFixed": true,
       "matchId": "DFL-MAT-J043SA",
-      "matchStatus": "PRE_MATCH",
+      "matchStatus": "FINAL_WHISTLE",
       "matchday": 14,
       "matchdayRange": {
         "end": "2026-12-06T00:00:00+0000",
         "start": "2026-12-04T00:00:00+0000"
       },
+      "minuteOfPlay": {
+        "injuryTime": 6,
+        "minute": 90
+      },
       "plannedKickOff": "2026-12-04T17:30:00+0000",
+      "score": {
+        "away": {
+          "fulltime": 1,
+          "halftime": 1,
+          "live": 1
+        },
+        "home": {
+          "fulltime": 2,
+          "halftime": 1,
+          "live": 2
+        }
+      },
       "seasonOrder": 119,
       "slugs": {
         "slugLong": "fc-energie-cottbus-vs-vfl-osnabrueck"
@@ -48,15 +71,38 @@
       "dflDatalibraryMatchId": "DFL-MAT-J043S9",
       "dflDatalibraryMatchdayId": "DFL-DAY-004CC6",
       "dflDatalibrarySeasonId": "DFL-SEA-0001KA",
+      "en": {
+        "highlightVideo": {
+          "duration": 53,
+          "videoId": "wcFB1pny"
+        }
+      },
+      "kickOff": "2026-12-04T17:30:01+0000",
       "matchDateFixed": true,
       "matchId": "DFL-MAT-J043S9",
-      "matchStatus": "PRE_MATCH",
+      "matchStatus": "FINAL_WHISTLE",
       "matchday": 14,
       "matchdayRange": {
         "end": "2026-12-06T00:00:00+0000",
         "start": "2026-12-04T00:00:00+0000"
       },
+      "minuteOfPlay": {
+        "injuryTime": 3,
+        "minute": 90
+      },
       "plannedKickOff": "2026-12-04T17:30:00+0000",
+      "score": {
+        "away": {
+          "fulltime": 0,
+          "halftime": 0,
+          "live": 0
+        },
+        "home": {
+          "fulltime": 0,
+          "halftime": 0,
+          "live": 0
+        }
+      },
       "seasonOrder": 118,
       "slugs": {
         "slugLong": "dsc-arminia-bielefeld-vs-sg-dynamo-dresden"
@@ -89,15 +135,32 @@
       "dflDatalibraryMatchId": "DFL-MAT-J043S8",
       "dflDatalibraryMatchdayId": "DFL-DAY-004CC6",
       "dflDatalibrarySeasonId": "DFL-SEA-0001KA",
+      "kickOff": "2026-12-05T12:00:04+0000",
       "matchDateFixed": true,
       "matchId": "DFL-MAT-J043S8",
-      "matchStatus": "PRE_MATCH",
+      "matchStatus": "FINAL_WHISTLE",
       "matchday": 14,
       "matchdayRange": {
         "end": "2026-12-06T00:00:00+0000",
         "start": "2026-12-04T00:00:00+0000"
       },
+      "minuteOfPlay": {
+        "injuryTime": 7,
+        "minute": 90
+      },
       "plannedKickOff": "2026-12-05T12:00:00+0000",
+      "score": {
+        "away": {
+          "fulltime": 1,
+          "halftime": 1,
+          "live": 1
+        },
+        "home": {
+          "fulltime": 0,
+          "halftime": 0,
+          "live": 0
+        }
+      },
       "seasonOrder": 122,
       "slugs": {
         "slugLong": "karlsruher-sc-vs-holstein-kiel"
@@ -130,15 +193,32 @@
       "dflDatalibraryMatchId": "DFL-MAT-J043S7",
       "dflDatalibraryMatchdayId": "DFL-DAY-004CC6",
       "dflDatalibrarySeasonId": "DFL-SEA-0001KA",
+      "kickOff": "2026-12-05T12:00:01+0000",
       "matchDateFixed": true,
       "matchId": "DFL-MAT-J043S7",
-      "matchStatus": "PRE_MATCH",
+      "matchStatus": "FINAL_WHISTLE",
       "matchday": 14,
       "matchdayRange": {
         "end": "2026-12-06T00:00:00+0000",
         "start": "2026-12-04T00:00:00+0000"
       },
+      "minuteOfPlay": {
+        "injuryTime": 6,
+        "minute": 90
+      },
       "plannedKickOff": "2026-12-05T12:00:00+0000",
+      "score": {
+        "away": {
+          "fulltime": 3,
+          "halftime": 2,
+          "live": 3
+        },
+        "home": {
+          "fulltime": 1,
+          "halftime": 0,
+          "live": 1
+        }
+      },
       "seasonOrder": 121,
       "slugs": {
         "slugLong": "1-fc-nuernberg-vs-vfl-bochum-1848"
@@ -171,15 +251,38 @@
       "dflDatalibraryMatchId": "DFL-MAT-J043S6",
       "dflDatalibraryMatchdayId": "DFL-DAY-004CC6",
       "dflDatalibrarySeasonId": "DFL-SEA-0001KA",
+      "en": {
+        "highlightVideo": {
+          "duration": 68,
+          "videoId": "B9OfkdNF"
+        }
+      },
+      "kickOff": "2026-12-05T12:00:02+0000",
       "matchDateFixed": true,
       "matchId": "DFL-MAT-J043S6",
-      "matchStatus": "PRE_MATCH",
+      "matchStatus": "FINAL_WHISTLE",
       "matchday": 14,
       "matchdayRange": {
         "end": "2026-12-06T00:00:00+0000",
         "start": "2026-12-04T00:00:00+0000"
       },
+      "minuteOfPlay": {
+        "injuryTime": 6,
+        "minute": 90
+      },
       "plannedKickOff": "2026-12-05T12:00:00+0000",
+      "score": {
+        "away": {
+          "fulltime": 2,
+          "halftime": 1,
+          "live": 2
+        },
+        "home": {
+          "fulltime": 3,
+          "halftime": 1,
+          "live": 3
+        }
+      },
       "seasonOrder": 120,
       "slugs": {
         "slugLong": "1-fc-kaiserslautern-vs-spvgg-greuther-fuerth"

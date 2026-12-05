@@ -1,6 +1,6 @@
 {
   "url": "https://www.bundesliga.com/en/2bundesliga/table",
-  "retrieved_at": "2026-12-03 08:20 America/Sao_Paulo",
+  "retrieved_at": "2026-12-05 14:53 America/Sao_Paulo",
   "entries": [
     {
       "club": {
@@ -48,9 +48,34 @@
       "qualification": "PROMOTION",
       "rank": 2,
       "subRank": 0,
-      "tendency": "UP",
+      "tendency": "STABLE",
       "wins": 8,
       "qualificationColor": "#138F16"
+    },
+    {
+      "club": {
+        "dflDatalibraryClubId": "DFL-CLU-00000I",
+        "id": "DFL-CLU-00000I",
+        "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001KA/DFL-CLU-00000I.svg",
+        "nameFull": "1. FC Kaiserslautern",
+        "nameShort": "Kaiserslautern",
+        "slugifiedFull": "1-fc-kaiserslautern",
+        "slugifiedSmall": "kaiserslautern",
+        "threeLetterCode": "FCK"
+      },
+      "draws": 4,
+      "gamesPlayed": 14,
+      "goalDifference": 1,
+      "goalsAgainst": 14,
+      "goalsScored": 15,
+      "losses": 3,
+      "points": 25,
+      "qualification": "PLAY_OFF",
+      "rank": 3,
+      "subRank": 0,
+      "tendency": "UP",
+      "wins": 7,
+      "qualificationColor": "#EEAC57"
     },
     {
       "club": {
@@ -64,18 +89,17 @@
         "threeLetterCode": "FCN"
       },
       "draws": 3,
-      "gamesPlayed": 13,
-      "goalDifference": 10,
-      "goalsAgainst": 18,
-      "goalsScored": 28,
-      "losses": 3,
+      "gamesPlayed": 14,
+      "goalDifference": 8,
+      "goalsAgainst": 21,
+      "goalsScored": 29,
+      "losses": 4,
       "points": 24,
-      "qualification": "PLAY_OFF",
-      "rank": 3,
+      "qualification": "NONE",
+      "rank": 4,
       "subRank": 0,
       "tendency": "DOWN",
-      "wins": 7,
-      "qualificationColor": "#EEAC57"
+      "wins": 7
     },
     {
       "club": {
@@ -96,34 +120,58 @@
       "losses": 2,
       "points": 23,
       "qualification": "NONE",
-      "rank": 4,
+      "rank": 5,
       "subRank": 0,
-      "tendency": "STABLE",
+      "tendency": "DOWN",
       "wins": 6
     },
     {
       "club": {
-        "dflDatalibraryClubId": "DFL-CLU-00000I",
-        "id": "DFL-CLU-00000I",
-        "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001KA/DFL-CLU-00000I.svg",
-        "nameFull": "1. FC Kaiserslautern",
-        "nameShort": "Kaiserslautern",
-        "slugifiedFull": "1-fc-kaiserslautern",
-        "slugifiedSmall": "kaiserslautern",
-        "threeLetterCode": "FCK"
+        "dflDatalibraryClubId": "DFL-CLU-00000S",
+        "id": "DFL-CLU-00000S",
+        "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001KA/DFL-CLU-00000S.svg",
+        "nameFull": "VfL Bochum 1848",
+        "nameShort": "Bochum",
+        "slugifiedFull": "vfl-bochum-1848",
+        "slugifiedSmall": "bochum",
+        "threeLetterCode": "BOC"
+      },
+      "draws": 2,
+      "gamesPlayed": 14,
+      "goalDifference": 0,
+      "goalsAgainst": 16,
+      "goalsScored": 16,
+      "losses": 6,
+      "points": 20,
+      "qualification": "NONE",
+      "rank": 6,
+      "subRank": 0,
+      "tendency": "UP",
+      "wins": 6
+    },
+    {
+      "club": {
+        "dflDatalibraryClubId": "DFL-CLU-000015",
+        "id": "DFL-CLU-000015",
+        "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001KA/DFL-CLU-000015.svg",
+        "nameFull": "DSC Arminia Bielefeld",
+        "nameShort": "Bielefeld",
+        "slugifiedFull": "dsc-arminia-bielefeld",
+        "slugifiedSmall": "bielefeld",
+        "threeLetterCode": "DSC"
       },
       "draws": 4,
-      "gamesPlayed": 13,
-      "goalDifference": 0,
-      "goalsAgainst": 12,
-      "goalsScored": 12,
-      "losses": 3,
-      "points": 22,
+      "gamesPlayed": 14,
+      "goalDifference": 1,
+      "goalsAgainst": 18,
+      "goalsScored": 19,
+      "losses": 5,
+      "points": 19,
       "qualification": "NONE",
-      "rank": 5,
+      "rank": 7,
       "subRank": 0,
       "tendency": "STABLE",
-      "wins": 6
+      "wins": 5
     },
     {
       "club": {
@@ -144,31 +192,7 @@
       "losses": 4,
       "points": 19,
       "qualification": "NONE",
-      "rank": 6,
-      "subRank": 0,
-      "tendency": "UP",
-      "wins": 5
-    },
-    {
-      "club": {
-        "dflDatalibraryClubId": "DFL-CLU-000015",
-        "id": "DFL-CLU-000015",
-        "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001KA/DFL-CLU-000015.svg",
-        "nameFull": "DSC Arminia Bielefeld",
-        "nameShort": "Bielefeld",
-        "slugifiedFull": "dsc-arminia-bielefeld",
-        "slugifiedSmall": "bielefeld",
-        "threeLetterCode": "DSC"
-      },
-      "draws": 3,
-      "gamesPlayed": 13,
-      "goalDifference": 1,
-      "goalsAgainst": 18,
-      "goalsScored": 19,
-      "losses": 5,
-      "points": 18,
-      "qualification": "NONE",
-      "rank": 7,
+      "rank": 8,
       "subRank": 0,
       "tendency": "DOWN",
       "wins": 5
@@ -192,34 +216,34 @@
       "losses": 5,
       "points": 18,
       "qualification": "NONE",
-      "rank": 8,
+      "rank": 9,
       "subRank": 0,
-      "tendency": "UP",
+      "tendency": "DOWN",
       "wins": 5
     },
     {
       "club": {
-        "dflDatalibraryClubId": "DFL-CLU-00000S",
-        "id": "DFL-CLU-00000S",
-        "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001KA/DFL-CLU-00000S.svg",
-        "nameFull": "VfL Bochum 1848",
-        "nameShort": "Bochum",
-        "slugifiedFull": "vfl-bochum-1848",
-        "slugifiedSmall": "bochum",
-        "threeLetterCode": "BOC"
+        "dflDatalibraryClubId": "DFL-CLU-00000N",
+        "id": "DFL-CLU-00000N",
+        "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001KA/DFL-CLU-00000N.svg",
+        "nameFull": "SG Dynamo Dresden",
+        "nameShort": "Dresden",
+        "slugifiedFull": "sg-dynamo-dresden",
+        "slugifiedSmall": "dresden",
+        "threeLetterCode": "SGD"
       },
-      "draws": 2,
-      "gamesPlayed": 13,
-      "goalDifference": -2,
-      "goalsAgainst": 15,
-      "goalsScored": 13,
+      "draws": 4,
+      "gamesPlayed": 14,
+      "goalDifference": -4,
+      "goalsAgainst": 23,
+      "goalsScored": 19,
       "losses": 6,
-      "points": 17,
+      "points": 16,
       "qualification": "NONE",
-      "rank": 9,
+      "rank": 10,
       "subRank": 0,
       "tendency": "UP",
-      "wins": 5
+      "wins": 4
     },
     {
       "club": {
@@ -240,9 +264,9 @@
       "losses": 6,
       "points": 15,
       "qualification": "NONE",
-      "rank": 10,
+      "rank": 11,
       "subRank": 0,
-      "tendency": "STABLE",
+      "tendency": "DOWN",
       "wins": 4
     },
     {
@@ -264,34 +288,58 @@
       "losses": 4,
       "points": 15,
       "qualification": "NONE",
-      "rank": 11,
+      "rank": 12,
       "subRank": 0,
       "tendency": "DOWN",
       "wins": 3
     },
     {
       "club": {
-        "dflDatalibraryClubId": "DFL-CLU-00000N",
-        "id": "DFL-CLU-00000N",
-        "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001KA/DFL-CLU-00000N.svg",
-        "nameFull": "SG Dynamo Dresden",
-        "nameShort": "Dresden",
-        "slugifiedFull": "sg-dynamo-dresden",
-        "slugifiedSmall": "dresden",
-        "threeLetterCode": "SGD"
+        "dflDatalibraryClubId": "DFL-CLU-000N5P",
+        "id": "DFL-CLU-000N5P",
+        "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001KA/DFL-CLU-000N5P.svg",
+        "nameFull": "Holstein Kiel",
+        "nameShort": "Kiel",
+        "slugifiedFull": "holstein-kiel",
+        "slugifiedSmall": "kiel",
+        "threeLetterCode": "KSV"
       },
-      "draws": 3,
-      "gamesPlayed": 13,
-      "goalDifference": -4,
-      "goalsAgainst": 23,
-      "goalsScored": 19,
+      "draws": 5,
+      "gamesPlayed": 14,
+      "goalDifference": -2,
+      "goalsAgainst": 17,
+      "goalsScored": 15,
       "losses": 6,
-      "points": 15,
+      "points": 14,
       "qualification": "NONE",
-      "rank": 12,
+      "rank": 13,
       "subRank": 0,
       "tendency": "UP",
-      "wins": 4
+      "wins": 3
+    },
+    {
+      "club": {
+        "dflDatalibraryClubId": "DFL-CLU-00000O",
+        "id": "DFL-CLU-00000O",
+        "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001KA/DFL-CLU-00000O.svg",
+        "nameFull": "FC Energie Cottbus",
+        "nameShort": "FC Energie",
+        "slugifiedFull": "fc-energie-cottbus",
+        "slugifiedSmall": "fc-energie",
+        "threeLetterCode": "FCE"
+      },
+      "draws": 5,
+      "gamesPlayed": 14,
+      "goalDifference": -6,
+      "goalsAgainst": 27,
+      "goalsScored": 21,
+      "losses": 6,
+      "points": 14,
+      "qualification": "NONE",
+      "rank": 14,
+      "subRank": 0,
+      "tendency": "UP",
+      "wins": 3
     },
     {
       "club": {
@@ -305,16 +353,16 @@
         "threeLetterCode": "SGF"
       },
       "draws": 4,
-      "gamesPlayed": 13,
-      "goalDifference": -7,
-      "goalsAgainst": 21,
-      "goalsScored": 14,
-      "losses": 6,
+      "gamesPlayed": 14,
+      "goalDifference": -8,
+      "goalsAgainst": 24,
+      "goalsScored": 16,
+      "losses": 7,
       "points": 13,
       "qualification": "NONE",
-      "rank": 13,
+      "rank": 15,
       "subRank": 0,
-      "tendency": "UP",
+      "tendency": "DOWN",
       "wins": 3
     },
     {
@@ -329,17 +377,18 @@
         "threeLetterCode": "OSN"
       },
       "draws": 3,
-      "gamesPlayed": 13,
-      "goalDifference": -5,
-      "goalsAgainst": 19,
-      "goalsScored": 14,
-      "losses": 7,
+      "gamesPlayed": 14,
+      "goalDifference": -6,
+      "goalsAgainst": 21,
+      "goalsScored": 15,
+      "losses": 8,
       "points": 12,
-      "qualification": "NONE",
-      "rank": 14,
+      "qualification": "PLAY_OFF",
+      "rank": 16,
       "subRank": 0,
       "tendency": "DOWN",
-      "wins": 3
+      "wins": 3,
+      "qualificationColor": "#EEAC57"
     },
     {
       "club": {
@@ -359,11 +408,12 @@
       "goalsScored": 12,
       "losses": 7,
       "points": 12,
-      "qualification": "NONE",
-      "rank": 15,
+      "qualification": "RELEGATION",
+      "rank": 17,
       "subRank": 0,
-      "tendency": "UP",
-      "wins": 3
+      "tendency": "DOWN",
+      "wins": 3,
+      "qualificationColor": "#D75452"
     },
     {
       "club": {
@@ -377,67 +427,17 @@
         "threeLetterCode": "KSC"
       },
       "draws": 3,
-      "gamesPlayed": 13,
-      "goalDifference": -13,
-      "goalsAgainst": 28,
+      "gamesPlayed": 14,
+      "goalDifference": -14,
+      "goalsAgainst": 29,
       "goalsScored": 15,
-      "losses": 7,
+      "losses": 8,
       "points": 12,
-      "qualification": "PLAY_OFF",
-      "rank": 16,
-      "subRank": 0,
-      "tendency": "DOWN",
-      "wins": 3,
-      "qualificationColor": "#EEAC57"
-    },
-    {
-      "club": {
-        "dflDatalibraryClubId": "DFL-CLU-000N5P",
-        "id": "DFL-CLU-000N5P",
-        "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001KA/DFL-CLU-000N5P.svg",
-        "nameFull": "Holstein Kiel",
-        "nameShort": "Kiel",
-        "slugifiedFull": "holstein-kiel",
-        "slugifiedSmall": "kiel",
-        "threeLetterCode": "KSV"
-      },
-      "draws": 5,
-      "gamesPlayed": 13,
-      "goalDifference": -3,
-      "goalsAgainst": 17,
-      "goalsScored": 14,
-      "losses": 6,
-      "points": 11,
-      "qualification": "RELEGATION",
-      "rank": 17,
-      "subRank": 0,
-      "tendency": "UP",
-      "wins": 2,
-      "qualificationColor": "#D75452"
-    },
-    {
-      "club": {
-        "dflDatalibraryClubId": "DFL-CLU-00000O",
-        "id": "DFL-CLU-00000O",
-        "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001KA/DFL-CLU-00000O.svg",
-        "nameFull": "FC Energie Cottbus",
-        "nameShort": "FC Energie",
-        "slugifiedFull": "fc-energie-cottbus",
-        "slugifiedSmall": "fc-energie",
-        "threeLetterCode": "FCE"
-      },
-      "draws": 5,
-      "gamesPlayed": 13,
-      "goalDifference": -7,
-      "goalsAgainst": 26,
-      "goalsScored": 19,
-      "losses": 6,
-      "points": 11,
       "qualification": "RELEGATION",
       "rank": 18,
       "subRank": 0,
       "tendency": "DOWN",
-      "wins": 2,
+      "wins": 3,
       "qualificationColor": "#D75452"
     }
   ]
