@@ -1,7 +1,7 @@
 {
   "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard",
-  "cutoff": "2026-12-05 14:53 America/Sao_Paulo",
-  "checked": 122,
+  "cutoff": "2026-12-06 14:47 America/Sao_Paulo",
+  "checked": 126,
   "mismatches": [],
   "missing": [],
   "results": [
@@ -1834,6 +1834,66 @@
       "espn_event_id": "401885034",
       "official_match_url": "https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/14/1-fc-kaiserslautern-vs-spvgg-greuther-fuerth/liveticker",
       "independent_match_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261205"
+    },
+    {
+      "round": 14,
+      "official_match_id": "DFL-MAT-J043S4",
+      "home": "Hannover 96",
+      "official_home_goals": "3",
+      "espn_home_goals": "3",
+      "away": "Hertha Berlin",
+      "official_away_goals": "3",
+      "espn_away_goals": "3",
+      "espn_status": "STATUS_FULL_TIME",
+      "match": true,
+      "espn_event_id": "401885036",
+      "official_match_url": "https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/14/hannover-96-vs-hertha-bsc/liveticker",
+      "independent_match_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261205"
+    },
+    {
+      "round": 14,
+      "official_match_id": "DFL-MAT-J043S5",
+      "home": "Darmstadt",
+      "official_home_goals": "1",
+      "espn_home_goals": "1",
+      "away": "Eintracht Braunschweig",
+      "official_away_goals": "0",
+      "espn_away_goals": "0",
+      "espn_status": "STATUS_FULL_TIME",
+      "match": true,
+      "espn_event_id": "401885035",
+      "official_match_url": "https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/14/sv-darmstadt-98-vs-eintracht-braunschweig/liveticker",
+      "independent_match_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261206"
+    },
+    {
+      "round": 14,
+      "official_match_id": "DFL-MAT-J043S3",
+      "home": "St. Pauli",
+      "official_home_goals": "2",
+      "espn_home_goals": "2",
+      "away": "Heidenheim",
+      "official_away_goals": "1",
+      "espn_away_goals": "1",
+      "espn_status": "STATUS_FULL_TIME",
+      "match": true,
+      "espn_event_id": "401885037",
+      "official_match_url": "https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/14/fc-st-pauli-vs-1-fc-heidenheim-1846/liveticker",
+      "independent_match_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261206"
+    },
+    {
+      "round": 14,
+      "official_match_id": "DFL-MAT-J043S2",
+      "home": "Wolfsburg",
+      "official_home_goals": "0",
+      "espn_home_goals": "0",
+      "away": "Magdeburg",
+      "official_away_goals": "3",
+      "espn_away_goals": "3",
+      "espn_status": "STATUS_FULL_TIME",
+      "match": true,
+      "espn_event_id": "401885038",
+      "official_match_url": "https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/14/vfl-wolfsburg-vs-1-fc-magdeburg/liveticker",
+      "independent_match_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261206"
     }
   ]
 }

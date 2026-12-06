@@ -121,10 +121,10 @@ round,date,date_range,kickoff_time,timezone,home,away,home_goals,away_goals,stat
 14,2026-12-05,,13:00,Europe/Berlin,Karlsruhe,Holstein Kiel,0,1,finished,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/14/karlsruher-sc-vs-holstein-kiel/liveticker,DFL-MAT-J043S8
 14,2026-12-05,,13:00,Europe/Berlin,Nuremberg,Bochum,1,3,finished,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/14/1-fc-nuernberg-vs-vfl-bochum-1848/liveticker,DFL-MAT-J043S7
 14,2026-12-05,,13:00,Europe/Berlin,Kaiserslautern,Greuther Fürth,3,2,finished,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/14/1-fc-kaiserslautern-vs-spvgg-greuther-fuerth/liveticker,DFL-MAT-J043S6
-14,2026-12-05,,20:30,Europe/Berlin,Hannover 96,Hertha Berlin,,,scheduled,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/14/hannover-96-vs-hertha-bsc/liveticker,DFL-MAT-J043S4
-14,2026-12-06,,13:30,Europe/Berlin,Darmstadt,Eintracht Braunschweig,,,scheduled,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/14/sv-darmstadt-98-vs-eintracht-braunschweig/liveticker,DFL-MAT-J043S5
-14,2026-12-06,,13:30,Europe/Berlin,St. Pauli,Heidenheim,,,scheduled,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/14/fc-st-pauli-vs-1-fc-heidenheim-1846/liveticker,DFL-MAT-J043S3
-14,2026-12-06,,13:30,Europe/Berlin,Wolfsburg,Magdeburg,,,scheduled,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/14/vfl-wolfsburg-vs-1-fc-magdeburg/liveticker,DFL-MAT-J043S2
+14,2026-12-05,,20:29,Europe/Berlin,Hannover 96,Hertha Berlin,3,3,finished,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/14/hannover-96-vs-hertha-bsc/liveticker,DFL-MAT-J043S4
+14,2026-12-06,,13:30,Europe/Berlin,Darmstadt,Eintracht Braunschweig,1,0,finished,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/14/sv-darmstadt-98-vs-eintracht-braunschweig/liveticker,DFL-MAT-J043S5
+14,2026-12-06,,13:30,Europe/Berlin,St. Pauli,Heidenheim,2,1,finished,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/14/fc-st-pauli-vs-1-fc-heidenheim-1846/liveticker,DFL-MAT-J043S3
+14,2026-12-06,,13:30,Europe/Berlin,Wolfsburg,Magdeburg,0,3,finished,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/14/vfl-wolfsburg-vs-1-fc-magdeburg/liveticker,DFL-MAT-J043S2
 15,2026-12-11,,18:30,Europe/Berlin,Magdeburg,Nuremberg,,,scheduled,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/15/1-fc-magdeburg-vs-1-fc-nuernberg/liveticker,DFL-MAT-J043SG
 15,2026-12-11,,18:30,Europe/Berlin,Arminia Bielefeld,Kaiserslautern,,,scheduled,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/15/dsc-arminia-bielefeld-vs-1-fc-kaiserslautern/liveticker,DFL-MAT-J043SF
 15,2026-12-12,,13:00,Europe/Berlin,Eintracht Braunschweig,Karlsruhe,,,scheduled,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/15/eintracht-braunschweig-vs-karlsruher-sc/liveticker,DFL-MAT-J043SH
