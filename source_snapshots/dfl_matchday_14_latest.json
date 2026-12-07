@@ -1,6 +1,6 @@
 {
   "url": "https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/14",
-  "retrieved_at": "2026-12-06 14:47 America/Sao_Paulo",
+  "retrieved_at": "2026-12-07 19:44 America/Sao_Paulo",
   "matches": [
     {
       "dflDatalibraryCompetitionId": "DFL-COM-000002",
@@ -9,7 +9,7 @@
       "dflDatalibrarySeasonId": "DFL-SEA-0001KA",
       "en": {
         "highlightVideo": {
-          "duration": 64,
+          "duration": 133,
           "videoId": "vfePKf4D"
         }
       },
@@ -73,7 +73,7 @@
       "dflDatalibrarySeasonId": "DFL-SEA-0001KA",
       "en": {
         "highlightVideo": {
-          "duration": 53,
+          "duration": 133,
           "videoId": "wcFB1pny"
         }
       },
@@ -137,7 +137,7 @@
       "dflDatalibrarySeasonId": "DFL-SEA-0001KA",
       "en": {
         "highlightVideo": {
-          "duration": 63,
+          "duration": 134,
           "videoId": "UxQuHzho"
         }
       },
@@ -201,7 +201,7 @@
       "dflDatalibrarySeasonId": "DFL-SEA-0001KA",
       "en": {
         "highlightVideo": {
-          "duration": 65,
+          "duration": 133,
           "videoId": "HfdjNa2S"
         }
       },
@@ -265,7 +265,7 @@
       "dflDatalibrarySeasonId": "DFL-SEA-0001KA",
       "en": {
         "highlightVideo": {
-          "duration": 68,
+          "duration": 133,
           "videoId": "B9OfkdNF"
         }
       },
@@ -329,11 +329,11 @@
       "dflDatalibrarySeasonId": "DFL-SEA-0001KA",
       "en": {
         "highlightVideo": {
-          "duration": 66,
+          "duration": 134,
           "videoId": "sc0Z3m0u"
         }
       },
-      "kickOff": "2026-12-05T19:29:59+0000",
+      "kickOff": "2026-12-05T19:30:01+0000",
       "matchDateFixed": true,
       "matchId": "DFL-MAT-J043S4",
       "matchStatus": "FINAL_WHISTLE",
@@ -393,7 +393,7 @@
       "dflDatalibrarySeasonId": "DFL-SEA-0001KA",
       "en": {
         "highlightVideo": {
-          "duration": 61,
+          "duration": 134,
           "videoId": "DfwtK2TS"
         }
       },
@@ -457,7 +457,7 @@
       "dflDatalibrarySeasonId": "DFL-SEA-0001KA",
       "en": {
         "highlightVideo": {
-          "duration": 61,
+          "duration": 134,
           "videoId": "9rXX74mC"
         }
       },
@@ -521,7 +521,7 @@
       "dflDatalibrarySeasonId": "DFL-SEA-0001KA",
       "en": {
         "highlightVideo": {
-          "duration": 60,
+          "duration": 134,
           "videoId": "SkG51rBj"
         }
       },
