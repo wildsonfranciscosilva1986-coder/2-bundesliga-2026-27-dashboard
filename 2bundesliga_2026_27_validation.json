@@ -1,23 +1,23 @@
 {
   "competition": "2. Bundesliga 2026/27",
-  "cutoff": "2026-12-10 23:31 America/Sao_Paulo",
+  "cutoff": "2026-12-12 22:05 America/Sao_Paulo",
   "official_fixture_slots": 306,
   "rounds": 34,
   "clubs": 18,
   "status_counts": {
-    "finished": 126,
-    "scheduled": 180
+    "finished": 132,
+    "scheduled": 174
   },
-  "final_results": 126,
-  "scheduled": 180,
+  "final_results": 132,
+  "scheduled": 174,
   "official_table_reconciliation": {
     "all_stats_match": true,
     "clubs_compared": 18,
     "mismatches": 0
   },
   "independent_ESPN_scores": {
-    "checked": 126,
-    "exact_fulltime_matches": 126,
+    "checked": 132,
+    "exact_fulltime_matches": 132,
     "mismatches": 0
   },
   "independent_ESPN_table": {
