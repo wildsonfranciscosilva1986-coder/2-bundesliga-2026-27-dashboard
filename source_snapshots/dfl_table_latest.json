@@ -1,6 +1,6 @@
 {
   "url": "https://www.bundesliga.com/en/2bundesliga/table",
-  "retrieved_at": "2026-12-12 22:05 America/Sao_Paulo",
+  "retrieved_at": "2026-12-13 21:45 America/Sao_Paulo",
   "entries": [
     {
       "club": {
@@ -54,6 +54,31 @@
     },
     {
       "club": {
+        "dflDatalibraryClubId": "DFL-CLU-000003",
+        "id": "DFL-CLU-000003",
+        "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001KA/DFL-CLU-000003.svg",
+        "nameFull": "VfL Wolfsburg",
+        "nameShort": "Wolfsburg",
+        "slugifiedFull": "vfl-wolfsburg",
+        "slugifiedSmall": "wolfsburg",
+        "threeLetterCode": "WOB"
+      },
+      "draws": 5,
+      "gamesPlayed": 15,
+      "goalDifference": 12,
+      "goalsAgainst": 20,
+      "goalsScored": 32,
+      "losses": 3,
+      "points": 26,
+      "qualification": "PLAY_OFF",
+      "rank": 3,
+      "subRank": 0,
+      "tendency": "UP",
+      "wins": 7,
+      "qualificationColor": "#EEAC57"
+    },
+    {
+      "club": {
         "dflDatalibraryClubId": "DFL-CLU-00000I",
         "id": "DFL-CLU-00000I",
         "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001KA/DFL-CLU-00000I.svg",
@@ -70,12 +95,11 @@
       "goalsScored": 17,
       "losses": 3,
       "points": 26,
-      "qualification": "PLAY_OFF",
-      "rank": 3,
+      "qualification": "NONE",
+      "rank": 4,
       "subRank": 0,
-      "tendency": "STABLE",
-      "wins": 7,
-      "qualificationColor": "#EEAC57"
+      "tendency": "DOWN",
+      "wins": 7
     },
     {
       "club": {
@@ -96,34 +120,34 @@
       "losses": 4,
       "points": 25,
       "qualification": "NONE",
-      "rank": 4,
+      "rank": 5,
       "subRank": 0,
-      "tendency": "STABLE",
+      "tendency": "DOWN",
       "wins": 7
     },
     {
       "club": {
-        "dflDatalibraryClubId": "DFL-CLU-000003",
-        "id": "DFL-CLU-000003",
-        "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001KA/DFL-CLU-000003.svg",
-        "nameFull": "VfL Wolfsburg",
-        "nameShort": "Wolfsburg",
-        "slugifiedFull": "vfl-wolfsburg",
-        "slugifiedSmall": "wolfsburg",
-        "threeLetterCode": "WOB"
+        "dflDatalibraryClubId": "DFL-CLU-00000S",
+        "id": "DFL-CLU-00000S",
+        "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001KA/DFL-CLU-00000S.svg",
+        "nameFull": "VfL Bochum 1848",
+        "nameShort": "Bochum",
+        "slugifiedFull": "vfl-bochum-1848",
+        "slugifiedSmall": "bochum",
+        "threeLetterCode": "BOC"
       },
-      "draws": 5,
-      "gamesPlayed": 14,
-      "goalDifference": 10,
-      "goalsAgainst": 20,
-      "goalsScored": 30,
-      "losses": 3,
+      "draws": 2,
+      "gamesPlayed": 15,
+      "goalDifference": 2,
+      "goalsAgainst": 18,
+      "goalsScored": 20,
+      "losses": 6,
       "points": 23,
       "qualification": "NONE",
-      "rank": 5,
+      "rank": 6,
       "subRank": 0,
       "tendency": "STABLE",
-      "wins": 6
+      "wins": 7
     },
     {
       "club": {
@@ -144,34 +168,10 @@
       "losses": 5,
       "points": 20,
       "qualification": "NONE",
-      "rank": 6,
-      "subRank": 0,
-      "tendency": "UP",
-      "wins": 5
-    },
-    {
-      "club": {
-        "dflDatalibraryClubId": "DFL-CLU-00000S",
-        "id": "DFL-CLU-00000S",
-        "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001KA/DFL-CLU-00000S.svg",
-        "nameFull": "VfL Bochum 1848",
-        "nameShort": "Bochum",
-        "slugifiedFull": "vfl-bochum-1848",
-        "slugifiedSmall": "bochum",
-        "threeLetterCode": "BOC"
-      },
-      "draws": 2,
-      "gamesPlayed": 14,
-      "goalDifference": 0,
-      "goalsAgainst": 16,
-      "goalsScored": 16,
-      "losses": 6,
-      "points": 20,
-      "qualification": "NONE",
       "rank": 7,
       "subRank": 0,
-      "tendency": "DOWN",
-      "wins": 6
+      "tendency": "STABLE",
+      "wins": 5
     },
     {
       "club": {
@@ -199,6 +199,30 @@
     },
     {
       "club": {
+        "dflDatalibraryClubId": "DFL-CLU-00000H",
+        "id": "DFL-CLU-00000H",
+        "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001KA/DFL-CLU-00000H.svg",
+        "nameFull": "FC St. Pauli",
+        "nameShort": "St. Pauli",
+        "slugifiedFull": "fc-st-pauli",
+        "slugifiedSmall": "st-pauli",
+        "threeLetterCode": "STP"
+      },
+      "draws": 7,
+      "gamesPlayed": 15,
+      "goalDifference": -1,
+      "goalsAgainst": 19,
+      "goalsScored": 18,
+      "losses": 4,
+      "points": 19,
+      "qualification": "NONE",
+      "rank": 9,
+      "subRank": 0,
+      "tendency": "UP",
+      "wins": 4
+    },
+    {
+      "club": {
         "dflDatalibraryClubId": "DFL-CLU-000018",
         "id": "DFL-CLU-000018",
         "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001KA/DFL-CLU-000018.svg",
@@ -209,14 +233,14 @@
         "threeLetterCode": "FCH"
       },
       "draws": 4,
-      "gamesPlayed": 14,
-      "goalDifference": -2,
-      "goalsAgainst": 26,
-      "goalsScored": 24,
-      "losses": 5,
+      "gamesPlayed": 15,
+      "goalDifference": -4,
+      "goalsAgainst": 30,
+      "goalsScored": 26,
+      "losses": 6,
       "points": 19,
       "qualification": "NONE",
-      "rank": 9,
+      "rank": 10,
       "subRank": 0,
       "tendency": "DOWN",
       "wins": 5
@@ -240,7 +264,7 @@
       "losses": 6,
       "points": 19,
       "qualification": "NONE",
-      "rank": 10,
+      "rank": 11,
       "subRank": 0,
       "tendency": "DOWN",
       "wins": 5
@@ -264,34 +288,10 @@
       "losses": 7,
       "points": 18,
       "qualification": "NONE",
-      "rank": 11,
-      "subRank": 0,
-      "tendency": "UP",
-      "wins": 5
-    },
-    {
-      "club": {
-        "dflDatalibraryClubId": "DFL-CLU-00000H",
-        "id": "DFL-CLU-00000H",
-        "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001KA/DFL-CLU-00000H.svg",
-        "nameFull": "FC St. Pauli",
-        "nameShort": "St. Pauli",
-        "slugifiedFull": "fc-st-pauli",
-        "slugifiedSmall": "st-pauli",
-        "threeLetterCode": "STP"
-      },
-      "draws": 6,
-      "gamesPlayed": 14,
-      "goalDifference": -1,
-      "goalsAgainst": 19,
-      "goalsScored": 18,
-      "losses": 4,
-      "points": 18,
-      "qualification": "NONE",
       "rank": 12,
       "subRank": 0,
-      "tendency": "DOWN",
-      "wins": 4
+      "tendency": "STABLE",
+      "wins": 5
     },
     {
       "club": {
@@ -367,6 +367,31 @@
     },
     {
       "club": {
+        "dflDatalibraryClubId": "DFL-CLU-000014",
+        "id": "DFL-CLU-000014",
+        "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001K9/DFL-CLU-000014.svg",
+        "nameFull": "VfL Osnabrück",
+        "nameShort": "Osnabrück",
+        "slugifiedFull": "vfl-osnabrueck",
+        "slugifiedSmall": "osnabrueck",
+        "threeLetterCode": "OSN"
+      },
+      "draws": 4,
+      "gamesPlayed": 15,
+      "goalDifference": -6,
+      "goalsAgainst": 21,
+      "goalsScored": 15,
+      "losses": 8,
+      "points": 13,
+      "qualification": "PLAY_OFF",
+      "rank": 16,
+      "subRank": 0,
+      "tendency": "UP",
+      "wins": 3,
+      "qualificationColor": "#EEAC57"
+    },
+    {
+      "club": {
         "dflDatalibraryClubId": "DFL-CLU-00000W",
         "id": "DFL-CLU-00000W",
         "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001KA/DFL-CLU-00000W.svg",
@@ -377,41 +402,16 @@
         "threeLetterCode": "SGF"
       },
       "draws": 4,
-      "gamesPlayed": 14,
-      "goalDifference": -8,
-      "goalsAgainst": 24,
+      "gamesPlayed": 15,
+      "goalDifference": -10,
+      "goalsAgainst": 26,
       "goalsScored": 16,
-      "losses": 7,
-      "points": 13,
-      "qualification": "PLAY_OFF",
-      "rank": 16,
-      "subRank": 0,
-      "tendency": "STABLE",
-      "wins": 3,
-      "qualificationColor": "#EEAC57"
-    },
-    {
-      "club": {
-        "dflDatalibraryClubId": "DFL-CLU-000014",
-        "id": "DFL-CLU-000014",
-        "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001K9/DFL-CLU-000014.svg",
-        "nameFull": "VfL Osnabrück",
-        "nameShort": "Osnabrück",
-        "slugifiedFull": "vfl-osnabrueck",
-        "slugifiedSmall": "osnabrueck",
-        "threeLetterCode": "OSN"
-      },
-      "draws": 3,
-      "gamesPlayed": 14,
-      "goalDifference": -6,
-      "goalsAgainst": 21,
-      "goalsScored": 15,
       "losses": 8,
-      "points": 12,
+      "points": 13,
       "qualification": "RELEGATION",
       "rank": 17,
       "subRank": 0,
-      "tendency": "STABLE",
+      "tendency": "DOWN",
       "wins": 3,
       "qualificationColor": "#D75452"
     },

@@ -1,6 +1,6 @@
 {
   "url": "https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/28",
-  "retrieved_at": "2026-12-12 22:05 America/Sao_Paulo",
+  "retrieved_at": "2026-12-13 21:45 America/Sao_Paulo",
   "matches": [
     {
       "dflDatalibraryCompetitionId": "DFL-COM-000002",
@@ -35,7 +35,7 @@
           "dflDatalibraryClubId": "DFL-CLU-00000O",
           "gradientEndColor": "#FF0000",
           "gradientStartColor": "#FF0000",
-          "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001KA/DFL-CLU-00000O.svg",
+          "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001K9/DFL-CLU-00000O.svg",
           "nameFull": "FC Energie Cottbus",
           "nameShort": "FC Energie",
           "textColor": "#FFFFFF",
@@ -189,7 +189,7 @@
           "dflDatalibraryClubId": "DFL-CLU-000014",
           "gradientEndColor": "#572A86",
           "gradientStartColor": "#572A86",
-          "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001KA/DFL-CLU-000014.svg",
+          "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001K9/DFL-CLU-000014.svg",
           "nameFull": "VfL Osnabrück",
           "nameShort": "Osnabrück",
           "textColor": "#FFFFFF",

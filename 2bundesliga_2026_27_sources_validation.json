@@ -1,17 +1,17 @@
 {
   "competition": "2. Bundesliga",
   "season": "2026/27",
-  "as_of": "2026-12-12 22:05 America/Sao_Paulo",
-  "result_cutoff": "2026-12-12 22:05 America/Sao_Paulo",
-  "official_table_captured": "2026-12-12 22:05 America/Sao_Paulo",
-  "independent_table_captured": "2026-12-12 22:05 America/Sao_Paulo",
-  "fixture_snapshot_retrieved": "2026-12-12 22:05 America/Sao_Paulo",
+  "as_of": "2026-12-13 21:45 America/Sao_Paulo",
+  "result_cutoff": "2026-12-13 21:45 America/Sao_Paulo",
+  "official_table_captured": "2026-12-13 21:45 America/Sao_Paulo",
+  "independent_table_captured": "2026-12-13 21:45 America/Sao_Paulo",
+  "fixture_snapshot_retrieved": "2026-12-13 21:45 America/Sao_Paulo",
   "coverage": {
     "teams": 18,
     "rounds": 34,
     "official_fixtures": 306,
-    "final_results": 132,
-    "scheduled_fixtures": 174,
+    "final_results": 135,
+    "scheduled_fixtures": 171,
     "completed_rounds": "1,2,3,4,5,6,7,8,9,10,11,12,13,14,15"
   },
   "standings_snapshot": [
@@ -40,8 +40,20 @@
       "Pts": 30
     },
     {
-      "club": "Kaiserslautern",
+      "club": "Wolfsburg",
       "position": 3,
+      "MP": 15,
+      "W": 7,
+      "D": 5,
+      "L": 3,
+      "GF": 32,
+      "GA": 20,
+      "GD": 12,
+      "Pts": 26
+    },
+    {
+      "club": "Kaiserslautern",
+      "position": 4,
       "MP": 15,
       "W": 7,
       "D": 5,
@@ -53,7 +65,7 @@
     },
     {
       "club": "Nuremberg",
-      "position": 4,
+      "position": 5,
       "MP": 15,
       "W": 7,
       "D": 4,
@@ -64,20 +76,20 @@
       "Pts": 25
     },
     {
-      "club": "Wolfsburg",
-      "position": 5,
-      "MP": 14,
-      "W": 6,
-      "D": 5,
-      "L": 3,
-      "GF": 30,
-      "GA": 20,
-      "GD": 10,
+      "club": "Bochum",
+      "position": 6,
+      "MP": 15,
+      "W": 7,
+      "D": 2,
+      "L": 6,
+      "GF": 20,
+      "GA": 18,
+      "GD": 2,
       "Pts": 23
     },
     {
       "club": "Arminia Bielefeld",
-      "position": 6,
+      "position": 7,
       "MP": 15,
       "W": 5,
       "D": 5,
@@ -85,18 +97,6 @@
       "GF": 21,
       "GA": 20,
       "GD": 1,
-      "Pts": 20
-    },
-    {
-      "club": "Bochum",
-      "position": 7,
-      "MP": 14,
-      "W": 6,
-      "D": 2,
-      "L": 6,
-      "GF": 16,
-      "GA": 16,
-      "GD": 0,
       "Pts": 20
     },
     {
@@ -112,20 +112,32 @@
       "Pts": 19
     },
     {
-      "club": "Heidenheim",
+      "club": "St. Pauli",
       "position": 9,
-      "MP": 14,
+      "MP": 15,
+      "W": 4,
+      "D": 7,
+      "L": 4,
+      "GF": 18,
+      "GA": 19,
+      "GD": -1,
+      "Pts": 19
+    },
+    {
+      "club": "Heidenheim",
+      "position": 10,
+      "MP": 15,
       "W": 5,
       "D": 4,
-      "L": 5,
-      "GF": 24,
-      "GA": 26,
-      "GD": -2,
+      "L": 6,
+      "GF": 26,
+      "GA": 30,
+      "GD": -4,
       "Pts": 19
     },
     {
       "club": "Hannover 96",
-      "position": 10,
+      "position": 11,
       "MP": 15,
       "W": 5,
       "D": 4,
@@ -137,7 +149,7 @@
     },
     {
       "club": "Eintracht Braunschweig",
-      "position": 11,
+      "position": 12,
       "MP": 15,
       "W": 5,
       "D": 3,
@@ -145,18 +157,6 @@
       "GF": 23,
       "GA": 23,
       "GD": 0,
-      "Pts": 18
-    },
-    {
-      "club": "St. Pauli",
-      "position": 12,
-      "MP": 14,
-      "W": 4,
-      "D": 6,
-      "L": 4,
-      "GF": 18,
-      "GA": 19,
-      "GD": -1,
       "Pts": 18
     },
     {
@@ -196,28 +196,28 @@
       "Pts": 14
     },
     {
-      "club": "Greuther Fürth",
+      "club": "VfL Osnabrück",
       "position": 16,
-      "MP": 14,
+      "MP": 15,
       "W": 3,
       "D": 4,
-      "L": 7,
-      "GF": 16,
-      "GA": 24,
-      "GD": -8,
-      "Pts": 13
-    },
-    {
-      "club": "VfL Osnabrück",
-      "position": 17,
-      "MP": 14,
-      "W": 3,
-      "D": 3,
       "L": 8,
       "GF": 15,
       "GA": 21,
       "GD": -6,
-      "Pts": 12
+      "Pts": 13
+    },
+    {
+      "club": "Greuther Fürth",
+      "position": 17,
+      "MP": 15,
+      "W": 3,
+      "D": 4,
+      "L": 8,
+      "GF": 16,
+      "GA": 26,
+      "GD": -10,
+      "Pts": 13
     },
     {
       "club": "Karlsruhe",
@@ -258,8 +258,20 @@
       "Pts": 30
     },
     {
-      "club": "Kaiserslautern",
+      "club": "Wolfsburg",
       "position": 3,
+      "MP": 15,
+      "W": 7,
+      "D": 5,
+      "L": 3,
+      "GF": 32,
+      "GA": 20,
+      "GD": 12,
+      "Pts": 26
+    },
+    {
+      "club": "Kaiserslautern",
+      "position": 4,
       "MP": 15,
       "W": 7,
       "D": 5,
@@ -271,7 +283,7 @@
     },
     {
       "club": "Nuremberg",
-      "position": 4,
+      "position": 5,
       "MP": 15,
       "W": 7,
       "D": 4,
@@ -282,20 +294,20 @@
       "Pts": 25
     },
     {
-      "club": "Wolfsburg",
-      "position": 5,
-      "MP": 14,
-      "W": 6,
-      "D": 5,
-      "L": 3,
-      "GF": 30,
-      "GA": 20,
-      "GD": 10,
+      "club": "Bochum",
+      "position": 6,
+      "MP": 15,
+      "W": 7,
+      "D": 2,
+      "L": 6,
+      "GF": 20,
+      "GA": 18,
+      "GD": 2,
       "Pts": 23
     },
     {
       "club": "Arminia Bielefeld",
-      "position": 6,
+      "position": 7,
       "MP": 15,
       "W": 5,
       "D": 5,
@@ -303,18 +315,6 @@
       "GF": 21,
       "GA": 20,
       "GD": 1,
-      "Pts": 20
-    },
-    {
-      "club": "Bochum",
-      "position": 7,
-      "MP": 14,
-      "W": 6,
-      "D": 2,
-      "L": 6,
-      "GF": 16,
-      "GA": 16,
-      "GD": 0,
       "Pts": 20
     },
     {
@@ -330,20 +330,32 @@
       "Pts": 19
     },
     {
-      "club": "Heidenheim",
+      "club": "St. Pauli",
       "position": 9,
-      "MP": 14,
+      "MP": 15,
+      "W": 4,
+      "D": 7,
+      "L": 4,
+      "GF": 18,
+      "GA": 19,
+      "GD": -1,
+      "Pts": 19
+    },
+    {
+      "club": "Heidenheim",
+      "position": 10,
+      "MP": 15,
       "W": 5,
       "D": 4,
-      "L": 5,
-      "GF": 24,
-      "GA": 26,
-      "GD": -2,
+      "L": 6,
+      "GF": 26,
+      "GA": 30,
+      "GD": -4,
       "Pts": 19
     },
     {
       "club": "Hannover 96",
-      "position": 10,
+      "position": 11,
       "MP": 15,
       "W": 5,
       "D": 4,
@@ -355,7 +367,7 @@
     },
     {
       "club": "Eintracht Braunschweig",
-      "position": 11,
+      "position": 12,
       "MP": 15,
       "W": 5,
       "D": 3,
@@ -363,18 +375,6 @@
       "GF": 23,
       "GA": 23,
       "GD": 0,
-      "Pts": 18
-    },
-    {
-      "club": "St. Pauli",
-      "position": 12,
-      "MP": 14,
-      "W": 4,
-      "D": 6,
-      "L": 4,
-      "GF": 18,
-      "GA": 19,
-      "GD": -1,
       "Pts": 18
     },
     {
@@ -414,28 +414,28 @@
       "Pts": 14
     },
     {
-      "club": "Greuther Fürth",
+      "club": "VfL Osnabrück",
       "position": 16,
-      "MP": 14,
+      "MP": 15,
       "W": 3,
       "D": 4,
-      "L": 7,
-      "GF": 16,
-      "GA": 24,
-      "GD": -8,
-      "Pts": 13
-    },
-    {
-      "club": "VfL Osnabrück",
-      "position": 17,
-      "MP": 14,
-      "W": 3,
-      "D": 3,
       "L": 8,
       "GF": 15,
       "GA": 21,
       "GD": -6,
-      "Pts": 12
+      "Pts": 13
+    },
+    {
+      "club": "Greuther Fürth",
+      "position": 17,
+      "MP": 15,
+      "W": 3,
+      "D": 4,
+      "L": 8,
+      "GF": 16,
+      "GA": 26,
+      "GD": -10,
+      "Pts": 13
     },
     {
       "club": "Karlsruhe",
@@ -464,14 +464,14 @@
     {
       "name": "Independent ESPN results",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard",
-      "finished_scores_checked": 132,
-      "identical_final_scores": 132,
+      "finished_scores_checked": 135,
+      "identical_final_scores": 135,
       "mismatches": 0
     }
   ],
   "result_reconciliation": {
     "table_page_discrepancy": {
-      "reported_total_played_matches": 132,
+      "reported_total_played_matches": 135,
       "current_status": "Current DFL table matches all final-only results."
     },
     "cross_checked_disputed_fixtures": [
@@ -1530,6 +1530,30 @@
         "score": "3-0",
         "official_match_url": "https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/15/sg-dynamo-dresden-vs-fc-energie-cottbus/liveticker",
         "independent_match_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261212"
+      },
+      {
+        "round": 15,
+        "home": "VfL Osnabrück",
+        "away": "St. Pauli",
+        "score": "0-0",
+        "official_match_url": "https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/15/vfl-osnabrueck-vs-fc-st-pauli/liveticker",
+        "independent_match_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261213"
+      },
+      {
+        "round": 15,
+        "home": "Greuther Fürth",
+        "away": "Wolfsburg",
+        "score": "0-2",
+        "official_match_url": "https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/15/spvgg-greuther-fuerth-vs-vfl-wolfsburg/liveticker",
+        "independent_match_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261213"
+      },
+      {
+        "round": 15,
+        "home": "Bochum",
+        "away": "Heidenheim",
+        "score": "4-2",
+        "official_match_url": "https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/15/vfl-bochum-1848-vs-1-fc-heidenheim-1846/liveticker",
+        "independent_match_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261213"
       }
     ]
   },
@@ -1537,14 +1561,14 @@
     "status": "PASS",
     "official_score_derived_table": "PASS 18/18",
     "independent_score_derived_table": "PASS 18/18",
-    "final_scores_checked": 132,
+    "final_scores_checked": 135,
     "schedule_integrity": "PASS 306 fixtures, 9 per round, every club once per round."
   },
   "source_validation": {
     "status": "PASS",
     "official_table_matches": 18,
     "espn_table_matches": 18,
-    "espn_scores_checked": 132,
+    "espn_scores_checked": 135,
     "score_mismatches": 0
   }
 }

@@ -1,6 +1,6 @@
 {
   "url": "https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/15",
-  "retrieved_at": "2026-12-12 22:05 America/Sao_Paulo",
+  "retrieved_at": "2026-12-13 21:45 America/Sao_Paulo",
   "matches": [
     {
       "dflDatalibraryCompetitionId": "DFL-COM-000002",
@@ -391,15 +391,38 @@
       "dflDatalibraryMatchId": "DFL-MAT-J043SJ",
       "dflDatalibraryMatchdayId": "DFL-DAY-004CC7",
       "dflDatalibrarySeasonId": "DFL-SEA-0001KA",
+      "en": {
+        "highlightVideo": {
+          "duration": 65,
+          "videoId": "4poW57mD"
+        }
+      },
+      "kickOff": "2026-12-13T12:32:05+0000",
       "matchDateFixed": true,
       "matchId": "DFL-MAT-J043SJ",
-      "matchStatus": "PRE_MATCH",
+      "matchStatus": "FINAL_WHISTLE",
       "matchday": 15,
       "matchdayRange": {
         "end": "2026-12-13T00:00:00+0000",
         "start": "2026-12-11T00:00:00+0000"
       },
+      "minuteOfPlay": {
+        "injuryTime": 4,
+        "minute": 90
+      },
       "plannedKickOff": "2026-12-13T12:30:00+0000",
+      "score": {
+        "away": {
+          "fulltime": 0,
+          "halftime": 0,
+          "live": 0
+        },
+        "home": {
+          "fulltime": 0,
+          "halftime": 0,
+          "live": 0
+        }
+      },
       "seasonOrder": 135,
       "slugs": {
         "slugLong": "vfl-osnabrueck-vs-fc-st-pauli"
@@ -419,7 +442,7 @@
           "dflDatalibraryClubId": "DFL-CLU-000014",
           "gradientEndColor": "#572A86",
           "gradientStartColor": "#572A86",
-          "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001KA/DFL-CLU-000014.svg",
+          "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001K9/DFL-CLU-000014.svg",
           "nameFull": "VfL Osnabrück",
           "nameShort": "Osnabrück",
           "textColor": "#FFFFFF",
@@ -432,15 +455,38 @@
       "dflDatalibraryMatchId": "DFL-MAT-J043SI",
       "dflDatalibraryMatchdayId": "DFL-DAY-004CC7",
       "dflDatalibrarySeasonId": "DFL-SEA-0001KA",
+      "en": {
+        "highlightVideo": {
+          "duration": 63,
+          "videoId": "UsX8X61B"
+        }
+      },
+      "kickOff": "2026-12-13T12:30:01+0000",
       "matchDateFixed": true,
       "matchId": "DFL-MAT-J043SI",
-      "matchStatus": "PRE_MATCH",
+      "matchStatus": "FINAL_WHISTLE",
       "matchday": 15,
       "matchdayRange": {
         "end": "2026-12-13T00:00:00+0000",
         "start": "2026-12-11T00:00:00+0000"
       },
+      "minuteOfPlay": {
+        "injuryTime": 3,
+        "minute": 90
+      },
       "plannedKickOff": "2026-12-13T12:30:00+0000",
+      "score": {
+        "away": {
+          "fulltime": 2,
+          "halftime": 1,
+          "live": 2
+        },
+        "home": {
+          "fulltime": 0,
+          "halftime": 0,
+          "live": 0
+        }
+      },
       "seasonOrder": 134,
       "slugs": {
         "slugLong": "spvgg-greuther-fuerth-vs-vfl-wolfsburg"
@@ -473,15 +519,38 @@
       "dflDatalibraryMatchId": "DFL-MAT-J043SC",
       "dflDatalibraryMatchdayId": "DFL-DAY-004CC7",
       "dflDatalibrarySeasonId": "DFL-SEA-0001KA",
+      "en": {
+        "highlightVideo": {
+          "duration": 68,
+          "videoId": "kjkB7lDO"
+        }
+      },
+      "kickOff": "2026-12-13T12:30:08+0000",
       "matchDateFixed": true,
       "matchId": "DFL-MAT-J043SC",
-      "matchStatus": "PRE_MATCH",
+      "matchStatus": "FINAL_WHISTLE",
       "matchday": 15,
       "matchdayRange": {
         "end": "2026-12-13T00:00:00+0000",
         "start": "2026-12-11T00:00:00+0000"
       },
+      "minuteOfPlay": {
+        "injuryTime": 6,
+        "minute": 90
+      },
       "plannedKickOff": "2026-12-13T12:30:00+0000",
+      "score": {
+        "away": {
+          "fulltime": 2,
+          "halftime": 1,
+          "live": 2
+        },
+        "home": {
+          "fulltime": 4,
+          "halftime": 2,
+          "live": 4
+        }
+      },
       "seasonOrder": 133,
       "slugs": {
         "slugLong": "vfl-bochum-1848-vs-1-fc-heidenheim-1846"

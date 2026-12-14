@@ -1,7 +1,7 @@
 {
   "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard",
-  "cutoff": "2026-12-12 22:05 America/Sao_Paulo",
-  "checked": 132,
+  "cutoff": "2026-12-13 21:45 America/Sao_Paulo",
+  "checked": 135,
   "mismatches": [],
   "missing": [],
   "results": [
@@ -1984,6 +1984,51 @@
       "espn_event_id": "401885027",
       "official_match_url": "https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/15/sg-dynamo-dresden-vs-fc-energie-cottbus/liveticker",
       "independent_match_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261212"
+    },
+    {
+      "round": 15,
+      "official_match_id": "DFL-MAT-J043SJ",
+      "home": "VfL Osnabrück",
+      "official_home_goals": "0",
+      "espn_home_goals": "0",
+      "away": "St. Pauli",
+      "official_away_goals": "0",
+      "espn_away_goals": "0",
+      "espn_status": "STATUS_FULL_TIME",
+      "match": true,
+      "espn_event_id": "401885021",
+      "official_match_url": "https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/15/vfl-osnabrueck-vs-fc-st-pauli/liveticker",
+      "independent_match_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261213"
+    },
+    {
+      "round": 15,
+      "official_match_id": "DFL-MAT-J043SI",
+      "home": "Greuther Fürth",
+      "official_home_goals": "0",
+      "espn_home_goals": "0",
+      "away": "Wolfsburg",
+      "official_away_goals": "2",
+      "espn_away_goals": "2",
+      "espn_status": "STATUS_FULL_TIME",
+      "match": true,
+      "espn_event_id": "401885022",
+      "official_match_url": "https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/15/spvgg-greuther-fuerth-vs-vfl-wolfsburg/liveticker",
+      "independent_match_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261213"
+    },
+    {
+      "round": 15,
+      "official_match_id": "DFL-MAT-J043SC",
+      "home": "Bochum",
+      "official_home_goals": "4",
+      "espn_home_goals": "4",
+      "away": "Heidenheim",
+      "official_away_goals": "2",
+      "espn_away_goals": "2",
+      "espn_status": "STATUS_FULL_TIME",
+      "match": true,
+      "espn_event_id": "401885028",
+      "official_match_url": "https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/15/vfl-bochum-1848-vs-1-fc-heidenheim-1846/liveticker",
+      "independent_match_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261213"
     }
   ]
 }

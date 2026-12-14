@@ -131,9 +131,9 @@ round,date,date_range,kickoff_time,timezone,home,away,home_goals,away_goals,stat
 15,2026-12-12,,13:00,Europe/Berlin,Holstein Kiel,Hannover 96,4,0,finished,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/15/holstein-kiel-vs-hannover-96/liveticker,DFL-MAT-J043SE
 15,2026-12-12,,13:01,Europe/Berlin,Hertha Berlin,Darmstadt,1,1,finished,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/15/hertha-bsc-vs-sv-darmstadt-98/liveticker,DFL-MAT-J043SB
 15,2026-12-12,,20:30,Europe/Berlin,Dynamo Dresden,Energie Cottbus,3,0,finished,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/15/sg-dynamo-dresden-vs-fc-energie-cottbus/liveticker,DFL-MAT-J043SD
-15,2026-12-13,,13:30,Europe/Berlin,VfL Osnabrück,St. Pauli,,,scheduled,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/15/vfl-osnabrueck-vs-fc-st-pauli/liveticker,DFL-MAT-J043SJ
-15,2026-12-13,,13:30,Europe/Berlin,Greuther Fürth,Wolfsburg,,,scheduled,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/15/spvgg-greuther-fuerth-vs-vfl-wolfsburg/liveticker,DFL-MAT-J043SI
-15,2026-12-13,,13:30,Europe/Berlin,Bochum,Heidenheim,,,scheduled,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/15/vfl-bochum-1848-vs-1-fc-heidenheim-1846/liveticker,DFL-MAT-J043SC
+15,2026-12-13,,13:32,Europe/Berlin,VfL Osnabrück,St. Pauli,0,0,finished,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/15/vfl-osnabrueck-vs-fc-st-pauli/liveticker,DFL-MAT-J043SJ
+15,2026-12-13,,13:30,Europe/Berlin,Greuther Fürth,Wolfsburg,0,2,finished,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/15/spvgg-greuther-fuerth-vs-vfl-wolfsburg/liveticker,DFL-MAT-J043SI
+15,2026-12-13,,13:30,Europe/Berlin,Bochum,Heidenheim,4,2,finished,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/15/vfl-bochum-1848-vs-1-fc-heidenheim-1846/liveticker,DFL-MAT-J043SC
 16,2026-12-18,,18:30,Europe/Berlin,Energie Cottbus,Holstein Kiel,,,scheduled,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/16/fc-energie-cottbus-vs-holstein-kiel/liveticker,DFL-MAT-J043SS
 16,2026-12-18,,18:30,Europe/Berlin,Nuremberg,VfL Osnabrück,,,scheduled,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/16/1-fc-nuernberg-vs-vfl-osnabrueck/liveticker,DFL-MAT-J043SP
 16,2026-12-19,,13:00,Europe/Berlin,Karlsruhe,Dynamo Dresden,,,scheduled,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/16/karlsruher-sc-vs-sg-dynamo-dresden/liveticker,DFL-MAT-J043SR
