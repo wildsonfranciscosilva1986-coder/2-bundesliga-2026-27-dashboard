@@ -1,8 +1,14 @@
 {
   "url": "https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/15",
-  "retrieved_at": "2026-12-15 03:29 America/Sao_Paulo",
+  "retrieved_at": "2026-12-16 01:15 America/Sao_Paulo",
   "matches": [
     {
+      "de": {
+        "highlightVideo": {
+          "duration": 133,
+          "videoId": "wW9QYVxt"
+        }
+      },
       "dflDatalibraryCompetitionId": "DFL-COM-000002",
       "dflDatalibraryMatchId": "DFL-MAT-J043SG",
       "dflDatalibraryMatchdayId": "DFL-DAY-004CC7",
@@ -67,6 +73,12 @@
       }
     },
     {
+      "de": {
+        "highlightVideo": {
+          "duration": 129,
+          "videoId": "P507ZO2X"
+        }
+      },
       "dflDatalibraryCompetitionId": "DFL-COM-000002",
       "dflDatalibraryMatchId": "DFL-MAT-J043SF",
       "dflDatalibraryMatchdayId": "DFL-DAY-004CC7",
@@ -131,6 +143,12 @@
       }
     },
     {
+      "de": {
+        "highlightVideo": {
+          "duration": 134,
+          "videoId": "phKSI6p2"
+        }
+      },
       "dflDatalibraryCompetitionId": "DFL-COM-000002",
       "dflDatalibraryMatchId": "DFL-MAT-J043SH",
       "dflDatalibraryMatchdayId": "DFL-DAY-004CC7",
@@ -195,6 +213,12 @@
       }
     },
     {
+      "de": {
+        "highlightVideo": {
+          "duration": 134,
+          "videoId": "gIh3IyUd"
+        }
+      },
       "dflDatalibraryCompetitionId": "DFL-COM-000002",
       "dflDatalibraryMatchId": "DFL-MAT-J043SE",
       "dflDatalibraryMatchdayId": "DFL-DAY-004CC7",
@@ -259,6 +283,12 @@
       }
     },
     {
+      "de": {
+        "highlightVideo": {
+          "duration": 134,
+          "videoId": "4FZAaVBf"
+        }
+      },
       "dflDatalibraryCompetitionId": "DFL-COM-000002",
       "dflDatalibraryMatchId": "DFL-MAT-J043SB",
       "dflDatalibraryMatchdayId": "DFL-DAY-004CC7",
@@ -323,6 +353,12 @@
       }
     },
     {
+      "de": {
+        "highlightVideo": {
+          "duration": 134,
+          "videoId": "NFFpKHPD"
+        }
+      },
       "dflDatalibraryCompetitionId": "DFL-COM-000002",
       "dflDatalibraryMatchId": "DFL-MAT-J043SD",
       "dflDatalibraryMatchdayId": "DFL-DAY-004CC7",
@@ -387,6 +423,12 @@
       }
     },
     {
+      "de": {
+        "highlightVideo": {
+          "duration": 134,
+          "videoId": "GoBHwPTD"
+        }
+      },
       "dflDatalibraryCompetitionId": "DFL-COM-000002",
       "dflDatalibraryMatchId": "DFL-MAT-J043SJ",
       "dflDatalibraryMatchdayId": "DFL-DAY-004CC7",
@@ -451,6 +493,12 @@
       }
     },
     {
+      "de": {
+        "highlightVideo": {
+          "duration": 134,
+          "videoId": "avUqDciX"
+        }
+      },
       "dflDatalibraryCompetitionId": "DFL-COM-000002",
       "dflDatalibraryMatchId": "DFL-MAT-J043SI",
       "dflDatalibraryMatchdayId": "DFL-DAY-004CC7",
@@ -515,6 +563,12 @@
       }
     },
     {
+      "de": {
+        "highlightVideo": {
+          "duration": 134,
+          "videoId": "V4CSEL9w"
+        }
+      },
       "dflDatalibraryCompetitionId": "DFL-COM-000002",
       "dflDatalibraryMatchId": "DFL-MAT-J043SC",
       "dflDatalibraryMatchdayId": "DFL-DAY-004CC7",
