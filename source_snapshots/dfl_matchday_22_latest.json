@@ -1,13 +1,95 @@
 {
   "url": "https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/22",
-  "retrieved_at": "2026-12-17 12:44 America/Sao_Paulo",
+  "retrieved_at": "2026-12-18 12:42 America/Sao_Paulo",
   "matches": [
+    {
+      "dflDatalibraryCompetitionId": "DFL-COM-000002",
+      "dflDatalibraryMatchId": "DFL-MAT-J043U5",
+      "dflDatalibraryMatchdayId": "DFL-DAY-004CCE",
+      "dflDatalibrarySeasonId": "DFL-SEA-0001KA",
+      "matchDateFixed": true,
+      "matchId": "DFL-MAT-J043U5",
+      "matchStatus": "PRE_MATCH",
+      "matchday": 22,
+      "matchdayRange": {
+        "end": "2027-02-21T00:00:00+0000",
+        "start": "2027-02-19T00:00:00+0000"
+      },
+      "plannedKickOff": "2027-02-19T17:30:00+0000",
+      "seasonOrder": 191,
+      "slugs": {
+        "slugLong": "hertha-bsc-vs-vfl-osnabrueck"
+      },
+      "teams": {
+        "away": {
+          "dflDatalibraryClubId": "DFL-CLU-000014",
+          "gradientEndColor": "#572A86",
+          "gradientStartColor": "#572A86",
+          "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001K9/DFL-CLU-000014.svg",
+          "nameFull": "VfL Osnabrück",
+          "nameShort": "Osnabrück",
+          "textColor": "#FFFFFF",
+          "threeLetterCode": "OSN"
+        },
+        "home": {
+          "dflDatalibraryClubId": "DFL-CLU-00000Z",
+          "gradientEndColor": "#0069B4",
+          "gradientStartColor": "#0069B4",
+          "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001KA/DFL-CLU-00000Z.svg",
+          "nameFull": "Hertha BSC",
+          "nameShort": "Hertha BSC",
+          "textColor": "#FFFFFF",
+          "threeLetterCode": "BSC"
+        }
+      }
+    },
+    {
+      "dflDatalibraryCompetitionId": "DFL-COM-000002",
+      "dflDatalibraryMatchId": "DFL-MAT-J043U2",
+      "dflDatalibraryMatchdayId": "DFL-DAY-004CCE",
+      "dflDatalibrarySeasonId": "DFL-SEA-0001KA",
+      "matchDateFixed": true,
+      "matchId": "DFL-MAT-J043U2",
+      "matchStatus": "PRE_MATCH",
+      "matchday": 22,
+      "matchdayRange": {
+        "end": "2027-02-21T00:00:00+0000",
+        "start": "2027-02-19T00:00:00+0000"
+      },
+      "plannedKickOff": "2027-02-19T17:30:00+0000",
+      "seasonOrder": 190,
+      "slugs": {
+        "slugLong": "vfl-wolfsburg-vs-fc-st-pauli"
+      },
+      "teams": {
+        "away": {
+          "dflDatalibraryClubId": "DFL-CLU-00000H",
+          "gradientEndColor": "#604734",
+          "gradientStartColor": "#604734",
+          "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001KA/DFL-CLU-00000H.svg",
+          "nameFull": "FC St. Pauli",
+          "nameShort": "St. Pauli",
+          "textColor": "#FFFFFF",
+          "threeLetterCode": "STP"
+        },
+        "home": {
+          "dflDatalibraryClubId": "DFL-CLU-000003",
+          "gradientEndColor": "#09633d",
+          "gradientStartColor": "#09633d",
+          "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001KA/DFL-CLU-000003.svg",
+          "nameFull": "VfL Wolfsburg",
+          "nameShort": "Wolfsburg",
+          "textColor": "#FFFFFF",
+          "threeLetterCode": "WOB"
+        }
+      }
+    },
     {
       "dflDatalibraryCompetitionId": "DFL-COM-000002",
       "dflDatalibraryMatchId": "DFL-MAT-J043UA",
       "dflDatalibraryMatchdayId": "DFL-DAY-004CCE",
       "dflDatalibrarySeasonId": "DFL-SEA-0001KA",
-      "matchDateFixed": false,
+      "matchDateFixed": true,
       "matchId": "DFL-MAT-J043UA",
       "matchStatus": "PRE_MATCH",
       "matchday": 22,
@@ -15,8 +97,8 @@
         "end": "2027-02-21T00:00:00+0000",
         "start": "2027-02-19T00:00:00+0000"
       },
-      "plannedKickOff": "2027-02-21T12:30:00+0000",
-      "seasonOrder": 198,
+      "plannedKickOff": "2027-02-20T12:00:00+0000",
+      "seasonOrder": 194,
       "slugs": {
         "slugLong": "fc-energie-cottbus-vs-karlsruher-sc"
       },
@@ -48,7 +130,7 @@
       "dflDatalibraryMatchId": "DFL-MAT-J043U9",
       "dflDatalibraryMatchdayId": "DFL-DAY-004CCE",
       "dflDatalibrarySeasonId": "DFL-SEA-0001KA",
-      "matchDateFixed": false,
+      "matchDateFixed": true,
       "matchId": "DFL-MAT-J043U9",
       "matchStatus": "PRE_MATCH",
       "matchday": 22,
@@ -56,8 +138,8 @@
         "end": "2027-02-21T00:00:00+0000",
         "start": "2027-02-19T00:00:00+0000"
       },
-      "plannedKickOff": "2027-02-21T12:30:00+0000",
-      "seasonOrder": 197,
+      "plannedKickOff": "2027-02-20T12:00:00+0000",
+      "seasonOrder": 193,
       "slugs": {
         "slugLong": "spvgg-greuther-fuerth-vs-vfl-bochum-1848"
       },
@@ -86,10 +168,92 @@
     },
     {
       "dflDatalibraryCompetitionId": "DFL-COM-000002",
+      "dflDatalibraryMatchId": "DFL-MAT-J043U6",
+      "dflDatalibraryMatchdayId": "DFL-DAY-004CCE",
+      "dflDatalibrarySeasonId": "DFL-SEA-0001KA",
+      "matchDateFixed": true,
+      "matchId": "DFL-MAT-J043U6",
+      "matchStatus": "PRE_MATCH",
+      "matchday": 22,
+      "matchdayRange": {
+        "end": "2027-02-21T00:00:00+0000",
+        "start": "2027-02-19T00:00:00+0000"
+      },
+      "plannedKickOff": "2027-02-20T12:00:00+0000",
+      "seasonOrder": 192,
+      "slugs": {
+        "slugLong": "sg-dynamo-dresden-vs-eintracht-braunschweig"
+      },
+      "teams": {
+        "away": {
+          "dflDatalibraryClubId": "DFL-CLU-00000X",
+          "gradientEndColor": "#0062AD",
+          "gradientStartColor": "#0062AD",
+          "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001KA/DFL-CLU-00000X.svg",
+          "nameFull": "Eintracht Braunschweig",
+          "nameShort": "Braunschweig",
+          "textColor": "#FFFFFF",
+          "threeLetterCode": "EBS"
+        },
+        "home": {
+          "dflDatalibraryClubId": "DFL-CLU-00000N",
+          "gradientEndColor": "#FFCD00",
+          "gradientStartColor": "#FFCD00",
+          "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001KA/DFL-CLU-00000N.svg",
+          "nameFull": "SG Dynamo Dresden",
+          "nameShort": "Dresden",
+          "textColor": "#000000",
+          "threeLetterCode": "SGD"
+        }
+      }
+    },
+    {
+      "dflDatalibraryCompetitionId": "DFL-COM-000002",
+      "dflDatalibraryMatchId": "DFL-MAT-J043U3",
+      "dflDatalibraryMatchdayId": "DFL-DAY-004CCE",
+      "dflDatalibrarySeasonId": "DFL-SEA-0001KA",
+      "matchDateFixed": true,
+      "matchId": "DFL-MAT-J043U3",
+      "matchStatus": "PRE_MATCH",
+      "matchday": 22,
+      "matchdayRange": {
+        "end": "2027-02-21T00:00:00+0000",
+        "start": "2027-02-19T00:00:00+0000"
+      },
+      "plannedKickOff": "2027-02-20T19:30:00+0000",
+      "seasonOrder": 195,
+      "slugs": {
+        "slugLong": "hannover-96-vs-1-fc-nuernberg"
+      },
+      "teams": {
+        "away": {
+          "dflDatalibraryClubId": "DFL-CLU-000005",
+          "gradientEndColor": "#C2102B",
+          "gradientStartColor": "#C2102B",
+          "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001KA/DFL-CLU-000005.svg",
+          "nameFull": "1. FC Nürnberg",
+          "nameShort": "Nürnberg",
+          "textColor": "#FFFFFF",
+          "threeLetterCode": "FCN"
+        },
+        "home": {
+          "dflDatalibraryClubId": "DFL-CLU-000001",
+          "gradientEndColor": "#FFFFFF",
+          "gradientStartColor": "#FFFFFF",
+          "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001KA/DFL-CLU-000001.svg",
+          "nameFull": "Hannover 96",
+          "nameShort": "Hannover",
+          "textColor": "#000000",
+          "threeLetterCode": "H96"
+        }
+      }
+    },
+    {
+      "dflDatalibraryCompetitionId": "DFL-COM-000002",
       "dflDatalibraryMatchId": "DFL-MAT-J043U8",
       "dflDatalibraryMatchdayId": "DFL-DAY-004CCE",
       "dflDatalibrarySeasonId": "DFL-SEA-0001KA",
-      "matchDateFixed": false,
+      "matchDateFixed": true,
       "matchId": "DFL-MAT-J043U8",
       "matchStatus": "PRE_MATCH",
       "matchday": 22,
@@ -98,7 +262,7 @@
         "start": "2027-02-19T00:00:00+0000"
       },
       "plannedKickOff": "2027-02-21T12:30:00+0000",
-      "seasonOrder": 196,
+      "seasonOrder": 198,
       "slugs": {
         "slugLong": "dsc-arminia-bielefeld-vs-sv-darmstadt-98"
       },
@@ -130,7 +294,7 @@
       "dflDatalibraryMatchId": "DFL-MAT-J043U7",
       "dflDatalibraryMatchdayId": "DFL-DAY-004CCE",
       "dflDatalibrarySeasonId": "DFL-SEA-0001KA",
-      "matchDateFixed": false,
+      "matchDateFixed": true,
       "matchId": "DFL-MAT-J043U7",
       "matchStatus": "PRE_MATCH",
       "matchday": 22,
@@ -139,7 +303,7 @@
         "start": "2027-02-19T00:00:00+0000"
       },
       "plannedKickOff": "2027-02-21T12:30:00+0000",
-      "seasonOrder": 195,
+      "seasonOrder": 197,
       "slugs": {
         "slugLong": "holstein-kiel-vs-1-fc-heidenheim-1846"
       },
@@ -168,92 +332,10 @@
     },
     {
       "dflDatalibraryCompetitionId": "DFL-COM-000002",
-      "dflDatalibraryMatchId": "DFL-MAT-J043U6",
-      "dflDatalibraryMatchdayId": "DFL-DAY-004CCE",
-      "dflDatalibrarySeasonId": "DFL-SEA-0001KA",
-      "matchDateFixed": false,
-      "matchId": "DFL-MAT-J043U6",
-      "matchStatus": "PRE_MATCH",
-      "matchday": 22,
-      "matchdayRange": {
-        "end": "2027-02-21T00:00:00+0000",
-        "start": "2027-02-19T00:00:00+0000"
-      },
-      "plannedKickOff": "2027-02-21T12:30:00+0000",
-      "seasonOrder": 194,
-      "slugs": {
-        "slugLong": "sg-dynamo-dresden-vs-eintracht-braunschweig"
-      },
-      "teams": {
-        "away": {
-          "dflDatalibraryClubId": "DFL-CLU-00000X",
-          "gradientEndColor": "#0062AD",
-          "gradientStartColor": "#0062AD",
-          "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001KA/DFL-CLU-00000X.svg",
-          "nameFull": "Eintracht Braunschweig",
-          "nameShort": "Braunschweig",
-          "textColor": "#FFFFFF",
-          "threeLetterCode": "EBS"
-        },
-        "home": {
-          "dflDatalibraryClubId": "DFL-CLU-00000N",
-          "gradientEndColor": "#FFCD00",
-          "gradientStartColor": "#FFCD00",
-          "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001KA/DFL-CLU-00000N.svg",
-          "nameFull": "SG Dynamo Dresden",
-          "nameShort": "Dresden",
-          "textColor": "#000000",
-          "threeLetterCode": "SGD"
-        }
-      }
-    },
-    {
-      "dflDatalibraryCompetitionId": "DFL-COM-000002",
-      "dflDatalibraryMatchId": "DFL-MAT-J043U5",
-      "dflDatalibraryMatchdayId": "DFL-DAY-004CCE",
-      "dflDatalibrarySeasonId": "DFL-SEA-0001KA",
-      "matchDateFixed": false,
-      "matchId": "DFL-MAT-J043U5",
-      "matchStatus": "PRE_MATCH",
-      "matchday": 22,
-      "matchdayRange": {
-        "end": "2027-02-21T00:00:00+0000",
-        "start": "2027-02-19T00:00:00+0000"
-      },
-      "plannedKickOff": "2027-02-21T12:30:00+0000",
-      "seasonOrder": 193,
-      "slugs": {
-        "slugLong": "hertha-bsc-vs-vfl-osnabrueck"
-      },
-      "teams": {
-        "away": {
-          "dflDatalibraryClubId": "DFL-CLU-000014",
-          "gradientEndColor": "#572A86",
-          "gradientStartColor": "#572A86",
-          "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001K9/DFL-CLU-000014.svg",
-          "nameFull": "VfL Osnabrück",
-          "nameShort": "Osnabrück",
-          "textColor": "#FFFFFF",
-          "threeLetterCode": "OSN"
-        },
-        "home": {
-          "dflDatalibraryClubId": "DFL-CLU-00000Z",
-          "gradientEndColor": "#0069B4",
-          "gradientStartColor": "#0069B4",
-          "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001KA/DFL-CLU-00000Z.svg",
-          "nameFull": "Hertha BSC",
-          "nameShort": "Hertha BSC",
-          "textColor": "#FFFFFF",
-          "threeLetterCode": "BSC"
-        }
-      }
-    },
-    {
-      "dflDatalibraryCompetitionId": "DFL-COM-000002",
       "dflDatalibraryMatchId": "DFL-MAT-J043U4",
       "dflDatalibraryMatchdayId": "DFL-DAY-004CCE",
       "dflDatalibrarySeasonId": "DFL-SEA-0001KA",
-      "matchDateFixed": false,
+      "matchDateFixed": true,
       "matchId": "DFL-MAT-J043U4",
       "matchStatus": "PRE_MATCH",
       "matchday": 22,
@@ -262,7 +344,7 @@
         "start": "2027-02-19T00:00:00+0000"
       },
       "plannedKickOff": "2027-02-21T12:30:00+0000",
-      "seasonOrder": 192,
+      "seasonOrder": 196,
       "slugs": {
         "slugLong": "1-fc-kaiserslautern-vs-1-fc-magdeburg"
       },
@@ -286,88 +368,6 @@
           "nameShort": "Kaiserslautern",
           "textColor": "#FFFFFF",
           "threeLetterCode": "FCK"
-        }
-      }
-    },
-    {
-      "dflDatalibraryCompetitionId": "DFL-COM-000002",
-      "dflDatalibraryMatchId": "DFL-MAT-J043U3",
-      "dflDatalibraryMatchdayId": "DFL-DAY-004CCE",
-      "dflDatalibrarySeasonId": "DFL-SEA-0001KA",
-      "matchDateFixed": false,
-      "matchId": "DFL-MAT-J043U3",
-      "matchStatus": "PRE_MATCH",
-      "matchday": 22,
-      "matchdayRange": {
-        "end": "2027-02-21T00:00:00+0000",
-        "start": "2027-02-19T00:00:00+0000"
-      },
-      "plannedKickOff": "2027-02-21T12:30:00+0000",
-      "seasonOrder": 191,
-      "slugs": {
-        "slugLong": "hannover-96-vs-1-fc-nuernberg"
-      },
-      "teams": {
-        "away": {
-          "dflDatalibraryClubId": "DFL-CLU-000005",
-          "gradientEndColor": "#C2102B",
-          "gradientStartColor": "#C2102B",
-          "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001KA/DFL-CLU-000005.svg",
-          "nameFull": "1. FC Nürnberg",
-          "nameShort": "Nürnberg",
-          "textColor": "#FFFFFF",
-          "threeLetterCode": "FCN"
-        },
-        "home": {
-          "dflDatalibraryClubId": "DFL-CLU-000001",
-          "gradientEndColor": "#FFFFFF",
-          "gradientStartColor": "#FFFFFF",
-          "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001KA/DFL-CLU-000001.svg",
-          "nameFull": "Hannover 96",
-          "nameShort": "Hannover",
-          "textColor": "#000000",
-          "threeLetterCode": "H96"
-        }
-      }
-    },
-    {
-      "dflDatalibraryCompetitionId": "DFL-COM-000002",
-      "dflDatalibraryMatchId": "DFL-MAT-J043U2",
-      "dflDatalibraryMatchdayId": "DFL-DAY-004CCE",
-      "dflDatalibrarySeasonId": "DFL-SEA-0001KA",
-      "matchDateFixed": false,
-      "matchId": "DFL-MAT-J043U2",
-      "matchStatus": "PRE_MATCH",
-      "matchday": 22,
-      "matchdayRange": {
-        "end": "2027-02-21T00:00:00+0000",
-        "start": "2027-02-19T00:00:00+0000"
-      },
-      "plannedKickOff": "2027-02-21T12:30:00+0000",
-      "seasonOrder": 190,
-      "slugs": {
-        "slugLong": "vfl-wolfsburg-vs-fc-st-pauli"
-      },
-      "teams": {
-        "away": {
-          "dflDatalibraryClubId": "DFL-CLU-00000H",
-          "gradientEndColor": "#604734",
-          "gradientStartColor": "#604734",
-          "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001KA/DFL-CLU-00000H.svg",
-          "nameFull": "FC St. Pauli",
-          "nameShort": "St. Pauli",
-          "textColor": "#FFFFFF",
-          "threeLetterCode": "STP"
-        },
-        "home": {
-          "dflDatalibraryClubId": "DFL-CLU-000003",
-          "gradientEndColor": "#09633d",
-          "gradientStartColor": "#09633d",
-          "logoUrl": "https://assets.bundesliga.com/clublogos/DFL-SEA-0001KA/DFL-CLU-000003.svg",
-          "nameFull": "VfL Wolfsburg",
-          "nameShort": "Wolfsburg",
-          "textColor": "#FFFFFF",
-          "threeLetterCode": "WOB"
         }
       }
     }
