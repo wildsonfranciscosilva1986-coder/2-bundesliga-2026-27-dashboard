@@ -134,11 +134,11 @@ round,date,date_range,kickoff_time,timezone,home,away,home_goals,away_goals,stat
 15,2026-12-13,,13:32,Europe/Berlin,VfL Osnabrück,St. Pauli,0,0,finished,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/15/vfl-osnabrueck-vs-fc-st-pauli/liveticker,DFL-MAT-J043SJ
 15,2026-12-13,,13:30,Europe/Berlin,Greuther Fürth,Wolfsburg,0,2,finished,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/15/spvgg-greuther-fuerth-vs-vfl-wolfsburg/liveticker,DFL-MAT-J043SI
 15,2026-12-13,,13:30,Europe/Berlin,Bochum,Heidenheim,4,2,finished,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/15/vfl-bochum-1848-vs-1-fc-heidenheim-1846/liveticker,DFL-MAT-J043SC
-16,2026-12-18,,18:30,Europe/Berlin,Energie Cottbus,Holstein Kiel,,,scheduled,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/16/fc-energie-cottbus-vs-holstein-kiel/liveticker,DFL-MAT-J043SS
-16,2026-12-18,,18:30,Europe/Berlin,Nuremberg,VfL Osnabrück,,,scheduled,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/16/1-fc-nuernberg-vs-vfl-osnabrueck/liveticker,DFL-MAT-J043SP
-16,2026-12-19,,13:00,Europe/Berlin,Karlsruhe,Dynamo Dresden,,,scheduled,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/16/karlsruher-sc-vs-sg-dynamo-dresden/liveticker,DFL-MAT-J043SR
-16,2026-12-19,,13:00,Europe/Berlin,St. Pauli,Hertha Berlin,,,scheduled,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/16/fc-st-pauli-vs-hertha-bsc/liveticker,DFL-MAT-J043SL
-16,2026-12-19,,13:00,Europe/Berlin,Wolfsburg,Arminia Bielefeld,,,scheduled,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/16/vfl-wolfsburg-vs-dsc-arminia-bielefeld/liveticker,DFL-MAT-J043SK
+16,2026-12-18,,18:30,Europe/Berlin,Energie Cottbus,Holstein Kiel,1,0,finished,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/16/fc-energie-cottbus-vs-holstein-kiel/liveticker,DFL-MAT-J043SS
+16,2026-12-18,,18:30,Europe/Berlin,Nuremberg,VfL Osnabrück,2,2,finished,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/16/1-fc-nuernberg-vs-vfl-osnabrueck/liveticker,DFL-MAT-J043SP
+16,2026-12-19,,13:00,Europe/Berlin,Karlsruhe,Dynamo Dresden,3,4,finished,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/16/karlsruher-sc-vs-sg-dynamo-dresden/liveticker,DFL-MAT-J043SR
+16,2026-12-19,,13:00,Europe/Berlin,St. Pauli,Hertha Berlin,1,4,finished,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/16/fc-st-pauli-vs-hertha-bsc/liveticker,DFL-MAT-J043SL
+16,2026-12-19,,13:00,Europe/Berlin,Wolfsburg,Arminia Bielefeld,1,1,finished,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/16/vfl-wolfsburg-vs-dsc-arminia-bielefeld/liveticker,DFL-MAT-J043SK
 16,2026-12-19,,20:30,Europe/Berlin,Bochum,Magdeburg,,,scheduled,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/16/vfl-bochum-1848-vs-1-fc-magdeburg/liveticker,DFL-MAT-J043SQ
 16,2026-12-20,,13:30,Europe/Berlin,Darmstadt,Greuther Fürth,,,scheduled,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/16/sv-darmstadt-98-vs-spvgg-greuther-fuerth/liveticker,DFL-MAT-J043SO
 16,2026-12-20,,13:30,Europe/Berlin,Hannover 96,Kaiserslautern,,,scheduled,https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/16/hannover-96-vs-1-fc-kaiserslautern/liveticker,DFL-MAT-J043SN

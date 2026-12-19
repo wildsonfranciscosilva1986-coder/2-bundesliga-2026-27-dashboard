@@ -1,7 +1,7 @@
-2. Bundesliga 2026/27 validation — cutoff 2026-12-18 12:42 America/Sao_Paulo
+2. Bundesliga 2026/27 validation — cutoff 2026-12-19 11:56 America/Sao_Paulo
 Coverage: 306/306 official fixtures; 34 rounds × 9; 18 clubs.
-Statuses: 135 confirmed finals; 171 scheduled.
+Statuses: 140 confirmed finals; 166 scheduled.
 Official DFL table reconciliation: PASS all 18 clubs across played, W-D-L, GF/GA/GD and points.
-Independent ESPN final-score check: PASS 135/135 exact STATUS_FULL_TIME results.
+Independent ESPN final-score check: PASS 140/140 exact STATUS_FULL_TIME results.
 Independent ESPN-derived table: PASS all 18 club vectors.
 No future or nonfinal score is included.
