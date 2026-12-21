@@ -1,6 +1,6 @@
 {
   "url": "https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/16",
-  "retrieved_at": "2026-12-19 11:56 America/Sao_Paulo",
+  "retrieved_at": "2026-12-21 15:51 America/Sao_Paulo",
   "matches": [
     {
       "dflDatalibraryCompetitionId": "DFL-COM-000002",
@@ -326,15 +326,38 @@
       "dflDatalibraryMatchId": "DFL-MAT-J043SQ",
       "dflDatalibraryMatchdayId": "DFL-DAY-004CC8",
       "dflDatalibrarySeasonId": "DFL-SEA-0001KA",
+      "en": {
+        "highlightVideo": {
+          "duration": 59,
+          "videoId": "9js7nMZ3"
+        }
+      },
+      "kickOff": "2026-12-19T19:30:09+0000",
       "matchDateFixed": true,
       "matchId": "DFL-MAT-J043SQ",
-      "matchStatus": "PRE_MATCH",
+      "matchStatus": "FINAL_WHISTLE",
       "matchday": 16,
       "matchdayRange": {
         "end": "2026-12-20T00:00:00+0000",
         "start": "2026-12-18T00:00:00+0000"
       },
+      "minuteOfPlay": {
+        "injuryTime": 6,
+        "minute": 90
+      },
       "plannedKickOff": "2026-12-19T19:30:00+0000",
+      "score": {
+        "away": {
+          "fulltime": 3,
+          "halftime": 0,
+          "live": 3
+        },
+        "home": {
+          "fulltime": 2,
+          "halftime": 0,
+          "live": 2
+        }
+      },
       "seasonOrder": 141,
       "slugs": {
         "slugLong": "vfl-bochum-1848-vs-1-fc-magdeburg"
@@ -367,15 +390,38 @@
       "dflDatalibraryMatchId": "DFL-MAT-J043SO",
       "dflDatalibraryMatchdayId": "DFL-DAY-004CC8",
       "dflDatalibrarySeasonId": "DFL-SEA-0001KA",
+      "en": {
+        "highlightVideo": {
+          "duration": 62,
+          "videoId": "CfYjF1iX"
+        }
+      },
+      "kickOff": "2026-12-20T12:30:02+0000",
       "matchDateFixed": true,
       "matchId": "DFL-MAT-J043SO",
-      "matchStatus": "PRE_MATCH",
+      "matchStatus": "FINAL_WHISTLE",
       "matchday": 16,
       "matchdayRange": {
         "end": "2026-12-20T00:00:00+0000",
         "start": "2026-12-18T00:00:00+0000"
       },
+      "minuteOfPlay": {
+        "injuryTime": 3,
+        "minute": 90
+      },
       "plannedKickOff": "2026-12-20T12:30:00+0000",
+      "score": {
+        "away": {
+          "fulltime": 0,
+          "halftime": 0,
+          "live": 0
+        },
+        "home": {
+          "fulltime": 2,
+          "halftime": 2,
+          "live": 2
+        }
+      },
       "seasonOrder": 144,
       "slugs": {
         "slugLong": "sv-darmstadt-98-vs-spvgg-greuther-fuerth"
@@ -408,15 +454,38 @@
       "dflDatalibraryMatchId": "DFL-MAT-J043SN",
       "dflDatalibraryMatchdayId": "DFL-DAY-004CC8",
       "dflDatalibrarySeasonId": "DFL-SEA-0001KA",
+      "en": {
+        "highlightVideo": {
+          "duration": 60,
+          "videoId": "7bZu8m5a"
+        }
+      },
+      "kickOff": "2026-12-20T12:30:02+0000",
       "matchDateFixed": true,
       "matchId": "DFL-MAT-J043SN",
-      "matchStatus": "PRE_MATCH",
+      "matchStatus": "FINAL_WHISTLE",
       "matchday": 16,
       "matchdayRange": {
         "end": "2026-12-20T00:00:00+0000",
         "start": "2026-12-18T00:00:00+0000"
       },
+      "minuteOfPlay": {
+        "injuryTime": 3,
+        "minute": 90
+      },
       "plannedKickOff": "2026-12-20T12:30:00+0000",
+      "score": {
+        "away": {
+          "fulltime": 1,
+          "halftime": 1,
+          "live": 1
+        },
+        "home": {
+          "fulltime": 3,
+          "halftime": 2,
+          "live": 3
+        }
+      },
       "seasonOrder": 143,
       "slugs": {
         "slugLong": "hannover-96-vs-1-fc-kaiserslautern"
@@ -449,15 +518,38 @@
       "dflDatalibraryMatchId": "DFL-MAT-J043SM",
       "dflDatalibraryMatchdayId": "DFL-DAY-004CC8",
       "dflDatalibrarySeasonId": "DFL-SEA-0001KA",
+      "en": {
+        "highlightVideo": {
+          "duration": 61,
+          "videoId": "x9w6ttSa"
+        }
+      },
+      "kickOff": "2026-12-20T12:32:36+0000",
       "matchDateFixed": true,
       "matchId": "DFL-MAT-J043SM",
-      "matchStatus": "PRE_MATCH",
+      "matchStatus": "FINAL_WHISTLE",
       "matchday": 16,
       "matchdayRange": {
         "end": "2026-12-20T00:00:00+0000",
         "start": "2026-12-18T00:00:00+0000"
       },
+      "minuteOfPlay": {
+        "injuryTime": 4,
+        "minute": 90
+      },
       "plannedKickOff": "2026-12-20T12:30:00+0000",
+      "score": {
+        "away": {
+          "fulltime": 2,
+          "halftime": 1,
+          "live": 2
+        },
+        "home": {
+          "fulltime": 3,
+          "halftime": 1,
+          "live": 3
+        }
+      },
       "seasonOrder": 142,
       "slugs": {
         "slugLong": "1-fc-heidenheim-1846-vs-eintracht-braunschweig"
